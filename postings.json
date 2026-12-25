@@ -1,20 +1,638 @@
 {
- "generatedAt": 1798215347105,
- "count": 4340,
+ "generatedAt": 1798233975692,
+ "count": 4368,
  "broken": [],
  "postings": [
   {
    "company": "Siemens",
-   "title": "Software Development Intern - EDA",
+   "title": "Research Intern - Scientific Machine Learning for Physics and Simulation",
+   "locations": [
+    "Remote in USA"
+   ],
+   "url": "https://siemens.avature.net/en_US/externaljobs/JobDetail/530519",
+   "active": true,
+   "posted": 1798231009000,
+   "season": "Spring 2027",
+   "source": "simplify",
+   "key": "siemens::research  scientific machine learning for physics and simulation",
+   "sources": [
+    "simplify"
+   ],
+   "watched": false,
+   "firmId": null,
+   "firmName": null,
+   "hot": null,
+   "sourceCount": 1
+  },
+  {
+   "company": "Siemens",
+   "title": "Research Intern - Machine Learning for Electronics Design Automation",
+   "locations": [
+    "Remote in USA"
+   ],
+   "url": "https://siemens.avature.net/en_US/externaljobs/JobDetail/530520",
+   "active": true,
+   "posted": 1798231005000,
+   "season": "Spring 2027",
+   "source": "simplify",
+   "key": "siemens::research  machine learning for electronics design automation",
+   "sources": [
+    "simplify"
+   ],
+   "watched": false,
+   "firmId": null,
+   "firmName": null,
+   "hot": null,
+   "sourceCount": 1
+  },
+  {
+   "company": "SMS group",
+   "title": "Engineering Intern",
+   "locations": [
+    "East Pittsburgh, PA"
+   ],
+   "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=352f56f5-15d9-4beb-bd53-16e5b87e3f8a&jobId=9201081151619_184&requisitionId=9201081151619_184",
+   "active": true,
+   "posted": 1798229045000,
+   "season": "Spring 2027",
+   "source": "simplify",
+   "key": "sms group::engineering",
+   "sources": [
+    "simplify"
+   ],
+   "watched": false,
+   "firmId": null,
+   "firmName": null,
+   "hot": null,
+   "sourceCount": 1
+  },
+  {
+   "company": "Lockheed Martin",
+   "title": "Software Engineer Intern - Simulation, RMS Core",
+   "locations": [
+    "Orlando, FL"
+   ],
+   "url": "https://lockheedmartin.eightfold.ai/careers/job/996478289395",
+   "active": true,
+   "posted": 1798228565000,
+   "season": "Summer 2027",
+   "source": "simplify",
+   "key": "lockheed martin::software engineer  simulation rms core",
+   "sources": [
+    "simplify"
+   ],
+   "watched": true,
+   "firmId": "lockheed",
+   "firmName": "Lockheed Martin",
+   "hot": false,
+   "sourceCount": 1
+  },
+  {
+   "company": "Lockheed Martin",
+   "title": "Engineering Intern, RMS Core",
+   "locations": [
+    "Mt Laurel, NJ"
+   ],
+   "url": "https://go.vansh.nyc/29O",
+   "active": true,
+   "posted": 1798228486000,
+   "season": "Summer",
+   "source": "vansh",
+   "key": "lockheed martin::engineering  rms core",
+   "sources": [
+    "vansh",
+    "simplify"
+   ],
+   "watched": true,
+   "firmId": "lockheed",
+   "firmName": "Lockheed Martin",
+   "hot": false,
+   "sourceCount": 2
+  },
+  {
+   "company": "Lockheed Martin",
+   "title": "AI Software Engineer Intern, Enterprise Business Services",
+   "locations": [
+    "United States"
+   ],
+   "url": "https://go.vansh.nyc/29N",
+   "active": true,
+   "posted": 1798228483000,
+   "season": "Summer",
+   "source": "vansh",
+   "key": "lockheed martin::ai software engineer  enterprise business services",
+   "sources": [
+    "vansh"
+   ],
+   "watched": true,
+   "firmId": "lockheed",
+   "firmName": "Lockheed Martin",
+   "hot": false,
+   "sourceCount": 1
+  },
+  {
+   "company": "Lockheed Martin",
+   "title": "Computer Vision Summer Intern - Space",
+   "locations": [
+    "Littleton, CO"
+   ],
+   "url": "https://lockheedmartin.eightfold.ai/careers/job/996478412396",
+   "active": true,
+   "posted": 1798228483000,
+   "season": "Summer 2027",
+   "source": "simplify",
+   "key": "lockheed martin::computer vision   space",
+   "sources": [
+    "simplify"
+   ],
+   "watched": true,
+   "firmId": "lockheed",
+   "firmName": "Lockheed Martin",
+   "hot": false,
+   "sourceCount": 1
+  },
+  {
+   "company": "Lockheed Martin",
+   "title": "Software Engineer Intern, Technical Space",
+   "locations": [
+    "Herndon, VA"
+   ],
+   "url": "https://go.vansh.nyc/29M",
+   "active": true,
+   "posted": 1798228478000,
+   "season": "Summer",
+   "source": "vansh",
+   "key": "lockheed martin::software engineer  technical space",
+   "sources": [
+    "vansh",
+    "simplify"
+   ],
+   "watched": true,
+   "firmId": "lockheed",
+   "firmName": "Lockheed Martin",
+   "hot": false,
+   "sourceCount": 2
+  },
+  {
+   "company": "Lockheed Martin",
+   "title": "Cyber Software Engineer Intern, Space",
+   "locations": [
+    "Herndon, VA"
+   ],
+   "url": "https://go.vansh.nyc/29L",
+   "active": true,
+   "posted": 1798228477000,
+   "season": "Summer",
+   "source": "vansh",
+   "key": "lockheed martin::cyber software engineer  space",
+   "sources": [
+    "vansh",
+    "simplify"
+   ],
+   "watched": true,
+   "firmId": "lockheed",
+   "firmName": "Lockheed Martin",
+   "hot": false,
+   "sourceCount": 2
+  },
+  {
+   "company": "Lockheed Martin",
+   "title": "Software Engineer Intern, Space",
+   "locations": [
+    "Littleton, CO"
+   ],
+   "url": "https://go.vansh.nyc/29K",
+   "active": true,
+   "posted": 1798228476000,
+   "season": "Summer",
+   "source": "vansh",
+   "key": "lockheed martin::software engineer  space",
+   "sources": [
+    "vansh",
+    "simplify"
+   ],
+   "watched": true,
+   "firmId": "lockheed",
+   "firmName": "Lockheed Martin",
+   "hot": false,
+   "sourceCount": 2
+  },
+  {
+   "company": "Lockheed Martin",
+   "title": "Software Engineer Intern, RMS Core",
+   "locations": [
+    "Orlando, FL"
+   ],
+   "url": "https://go.vansh.nyc/29J",
+   "active": true,
+   "posted": 1798228474000,
+   "season": "Summer",
+   "source": "vansh",
+   "key": "lockheed martin::software engineer  rms core",
+   "sources": [
+    "vansh",
+    "simplify"
+   ],
+   "watched": true,
+   "firmId": "lockheed",
+   "firmName": "Lockheed Martin",
+   "hot": false,
+   "sourceCount": 2
+  },
+  {
+   "company": "Oceaneering",
+   "title": "C++ Software Intern",
+   "locations": [
+    "Austin, TX",
+    "Lafayette, LA"
+   ],
+   "url": "https://ebfr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobs/job/11514",
+   "active": true,
+   "posted": 1798228340000,
+   "season": "Summer 2027",
+   "source": "simplify",
+   "key": "oceaneering::c software",
+   "sources": [
+    "simplify"
+   ],
+   "watched": false,
+   "firmId": null,
+   "firmName": null,
+   "hot": null,
+   "sourceCount": 1
+  },
+  {
+   "company": "Oceaneering",
+   "title": "C++ Robotics Algorithm Developer Intern",
+   "locations": [
+    "Austin, TX"
+   ],
+   "url": "https://ebfr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobs/job/11713",
+   "active": true,
+   "posted": 1798228338000,
+   "season": "Summer 2027",
+   "source": "simplify",
+   "key": "oceaneering::c robotics algorithm developer",
+   "sources": [
+    "simplify"
+   ],
+   "watched": false,
+   "firmId": null,
+   "firmName": null,
+   "hot": null,
+   "sourceCount": 1
+  },
+  {
+   "company": "Oceaneering",
+   "title": "Software Engineer Intern",
+   "locations": [
+    "Hanover, MD"
+   ],
+   "url": "https://ebfr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobs/job/11988",
+   "active": true,
+   "posted": 1798228335000,
+   "season": "Summer 2027",
+   "source": "simplify",
+   "key": "oceaneering::software engineer",
+   "sources": [
+    "simplify"
+   ],
+   "watched": false,
+   "firmId": null,
+   "firmName": null,
+   "hot": null,
+   "sourceCount": 1
+  },
+  {
+   "company": "First Solar (US)",
+   "title": "Product Strategy & AI Intern",
+   "locations": [
+    "Perrysburg, OH"
+   ],
+   "url": "https://go.vansh.nyc/29R",
+   "active": true,
+   "posted": 1798227971000,
+   "season": "Spring",
+   "source": "vansh",
+   "key": "first solar us::product strategy ai",
+   "sources": [
+    "vansh"
+   ],
+   "watched": false,
+   "firmId": null,
+   "firmName": null,
+   "hot": null,
+   "sourceCount": 1
+  },
+  {
+   "company": "First Solar",
+   "title": "Product Strategy & AI Intern",
+   "locations": [
+    "Perrysburg, OH"
+   ],
+   "url": "https://fa-esbv-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1026166",
+   "active": true,
+   "posted": 1798227971000,
+   "season": "Spring 2027",
+   "source": "simplify",
+   "key": "first solar::product strategy ai",
+   "sources": [
+    "simplify"
+   ],
+   "watched": false,
+   "firmId": null,
+   "firmName": null,
+   "hot": null,
+   "sourceCount": 1
+  },
+  {
+   "company": "First Solar",
+   "title": "Development Engineer Intern",
+   "locations": [
+    "Perrysburg, OH"
+   ],
+   "url": "https://fa-esbv-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1026088",
+   "active": true,
+   "posted": 1798227969000,
+   "season": "Spring 2027",
+   "source": "simplify",
+   "key": "first solar::development engineer",
+   "sources": [
+    "simplify"
+   ],
+   "watched": false,
+   "firmId": null,
+   "firmName": null,
+   "hot": null,
+   "sourceCount": 1
+  },
+  {
+   "company": "First Solar",
+   "title": "Software Engineer Intern",
+   "locations": [
+    "Perrysburg, OH"
+   ],
+   "url": "https://fa-esbv-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1025352",
+   "active": true,
+   "posted": 1798227968000,
+   "season": "Spring 2027",
+   "source": "simplify",
+   "key": "first solar::software engineer",
+   "sources": [
+    "simplify"
+   ],
+   "watched": false,
+   "firmId": null,
+   "firmName": null,
+   "hot": null,
+   "sourceCount": 1
+  },
+  {
+   "company": "First Solar",
+   "title": "Data Science Intern - Device Characterization",
+   "locations": [
+    "Perrysburg, OH"
+   ],
+   "url": "https://fa-esbv-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1026161",
+   "active": true,
+   "posted": 1798227966000,
+   "season": "Spring 2027",
+   "source": "simplify",
+   "key": "first solar::data science  device characterization",
+   "sources": [
+    "simplify"
+   ],
+   "watched": false,
+   "firmId": null,
+   "firmName": null,
+   "hot": null,
+   "sourceCount": 1
+  },
+  {
+   "company": "Hidden Level",
+   "title": "Full Stack Software Engineer Intern - Summer 2027",
+   "locations": [
+    "Syracuse, NY"
+   ],
+   "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cbabd1ae-568b-4f70-933b-3f462f76c1b5&jobId=9201494937563_1&requisitionId=9201494937563_1",
+   "active": true,
+   "posted": 1798227741000,
+   "season": "Summer 2027",
+   "source": "simplify",
+   "key": "hidden level::full stack software engineer",
+   "sources": [
+    "simplify"
+   ],
+   "watched": false,
+   "firmId": null,
+   "firmName": null,
+   "hot": null,
+   "sourceCount": 1
+  },
+  {
+   "company": "Hidden Level",
+   "title": "Embedded Software Engineer Intern",
+   "locations": [
+    "Syracuse, NY"
+   ],
+   "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cbabd1ae-568b-4f70-933b-3f462f76c1b5&jobId=9201494954355_1&requisitionId=9201494954355_1",
+   "active": true,
+   "posted": 1798227740000,
+   "season": "Summer 2027",
+   "source": "simplify",
+   "key": "hidden level::embedded software engineer",
+   "sources": [
+    "simplify"
+   ],
+   "watched": false,
+   "firmId": null,
+   "firmName": null,
+   "hot": null,
+   "sourceCount": 1
+  },
+  {
+   "company": "Autodesk",
+   "title": "PhD Research Intern - AI Research",
+   "locations": [
+    "SF"
+   ],
+   "url": "https://autodesk.eightfold.ai/careers/job/1443153850250",
+   "active": true,
+   "posted": 1798227528000,
+   "season": "Summer 2027",
+   "source": "simplify",
+   "key": "autodesk::phd research  ai research",
+   "sources": [
+    "simplify"
+   ],
+   "watched": false,
+   "firmId": null,
+   "firmName": null,
+   "hot": null,
+   "sourceCount": 1
+  },
+  {
+   "company": "New York Life Insurance Company",
+   "title": "IBM i Developer Intern",
+   "locations": [
+    "Tampa, FL"
+   ],
+   "url": "https://go.vansh.nyc/29E",
+   "active": true,
+   "posted": 1798227257000,
+   "season": "Summer",
+   "source": "vansh",
+   "key": "new york life insurance company::ibm i developer",
+   "sources": [
+    "vansh",
+    "simplify"
+   ],
+   "watched": false,
+   "firmId": null,
+   "firmName": null,
+   "hot": null,
+   "sourceCount": 2
+  },
+  {
+   "company": "BetaNXT",
+   "title": "Product Engineering Intern",
+   "locations": [
+    "Cary, NC"
+   ],
+   "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=21b5e71b-5e64-4d33-b8de-26ea145e664a&jobId=9200856170953_99&requisitionId=9200856170953_99",
+   "active": true,
+   "posted": 1798227165000,
+   "season": "Summer 2027",
+   "source": "simplify",
+   "key": "betanxt::product engineering",
+   "sources": [
+    "simplify"
+   ],
+   "watched": false,
+   "firmId": null,
+   "firmName": null,
+   "hot": null,
+   "sourceCount": 1
+  },
+  {
+   "company": "Stellantis",
+   "title": "Product Design Office – AI Design Intern - PDO",
+   "locations": [
+    "Auburn Hills, MI"
+   ],
+   "url": "https://myjobs.adp.com/stellantisexternalcx/cx/job-details?reqId=5001221690206",
+   "active": true,
+   "posted": 1798226551000,
+   "season": "Summer 2027",
+   "source": "simplify",
+   "key": "stellantis::product design office ai design  pdo",
+   "sources": [
+    "simplify"
+   ],
+   "watched": false,
+   "firmId": null,
+   "firmName": null,
+   "hot": null,
+   "sourceCount": 1
+  },
+  {
+   "company": "Lam Research",
+   "title": "Computational Software Engineer Intern",
+   "locations": [
+    "Waltham, MA"
+   ],
+   "url": "https://lamresearch.eightfold.ai/careers/job/1099557272232",
+   "active": true,
+   "posted": 1798225501000,
+   "season": "Summer 2027",
+   "source": "simplify",
+   "key": "lam research::computational software engineer",
+   "sources": [
+    "simplify"
+   ],
+   "watched": false,
+   "firmId": null,
+   "firmName": null,
+   "hot": null,
+   "sourceCount": 1
+  },
+  {
+   "company": "Siemens",
+   "title": "Research Intern - Machine Learning for Power Systems",
+   "locations": [
+    "Remote in USA"
+   ],
+   "url": "https://siemens.avature.net/en_US/externaljobs/JobDetail/530521",
+   "active": true,
+   "posted": 1798216431000,
+   "season": "Spring 2027",
+   "source": "simplify",
+   "key": "siemens::research  machine learning for power systems",
+   "sources": [
+    "simplify"
+   ],
+   "watched": false,
+   "firmId": null,
+   "firmName": null,
+   "hot": null,
+   "sourceCount": 1
+  },
+  {
+   "company": "Investment Company Institute",
+   "title": "Software Development & CRM Engineer Intern",
+   "locations": [
+    "Washington, DC"
+   ],
+   "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=3aaf76d2-2fb9-45bb-924b-74704d022a82&jobId=9201314683305_2&requisitionId=9201314683305_2",
+   "active": true,
+   "posted": 1798215219000,
+   "season": "Summer 2027",
+   "source": "simplify",
+   "key": "investment company institute::software development crm engineer",
+   "sources": [
+    "simplify"
+   ],
+   "watched": false,
+   "firmId": null,
+   "firmName": null,
+   "hot": null,
+   "sourceCount": 1
+  },
+  {
+   "company": "Siemens",
+   "title": "Software Development Intern, Lifecycle Collaboration Software",
+   "locations": [
+    "Troy, MI",
+    "Livonia, MI"
+   ],
+   "url": "https://go.vansh.nyc/29r",
+   "active": true,
+   "posted": 1798214374000,
+   "season": "Summer",
+   "source": "vansh",
+   "key": "siemens::software development  lifecycle collaboration software",
+   "sources": [
+    "vansh",
+    "simplify"
+   ],
+   "watched": false,
+   "firmId": null,
+   "firmName": null,
+   "hot": null,
+   "sourceCount": 2
+  },
+  {
+   "company": "Siemens",
+   "title": "Software Developer Intern",
    "locations": [
     "Burlington, MA"
    ],
-   "url": "https://siemens.avature.net/en_US/externaljobs/JobDetail/531926",
+   "url": "https://siemens.avature.net/en_US/externaljobs/JobDetail/531925",
    "active": true,
-   "posted": 1798214124000,
+   "posted": 1798214374000,
    "season": "Summer 2027",
    "source": "simplify",
-   "key": "siemens::software development  eda",
+   "key": "siemens::software developer",
    "sources": [
     "simplify"
    ],
@@ -26,108 +644,137 @@
   },
   {
    "company": "Siemens",
-   "title": "Physical Design & Product Engineering Intern - EDA",
+   "title": "Software Development Intern, EDA",
+   "locations": [
+    "Burlington, MA"
+   ],
+   "url": "https://go.vansh.nyc/29o",
+   "active": true,
+   "posted": 1798214124000,
+   "season": "Summer",
+   "source": "vansh",
+   "key": "siemens::software development  eda",
+   "sources": [
+    "vansh",
+    "simplify"
+   ],
+   "watched": false,
+   "firmId": null,
+   "firmName": null,
+   "hot": null,
+   "sourceCount": 2
+  },
+  {
+   "company": "Siemens",
+   "title": "Physical Design & Product Engineering Intern, EDA",
    "locations": [
     "Santa Clara, CA"
    ],
-   "url": "https://siemens.avature.net/en_US/externaljobs/JobDetail/531573",
+   "url": "https://go.vansh.nyc/29p",
    "active": true,
    "posted": 1798214124000,
-   "season": "Summer 2027",
-   "source": "simplify",
+   "season": "Summer",
+   "source": "vansh",
    "key": "siemens::physical design product engineering  eda",
    "sources": [
+    "vansh",
     "simplify"
    ],
    "watched": false,
    "firmId": null,
    "firmName": null,
    "hot": null,
-   "sourceCount": 1
+   "sourceCount": 2
   },
   {
    "company": "Siemens",
-   "title": "Infrastructure & Security Software Engineer Intern - Electronic Board Systems",
+   "title": "Infrastructure & Security Software Engineer Intern, Electronic Board Systems",
    "locations": [
-    "Remote in USA"
+    "Remote",
+    "United States"
    ],
-   "url": "https://siemens.avature.net/en_US/externaljobs/JobDetail/532871",
+   "url": "https://go.vansh.nyc/29m",
    "active": true,
    "posted": 1798213757000,
-   "season": "Summer 2027",
-   "source": "simplify",
+   "season": "Summer",
+   "source": "vansh",
    "key": "siemens::infrastructure security software engineer  electronic board systems",
    "sources": [
+    "vansh",
     "simplify"
    ],
    "watched": false,
    "firmId": null,
    "firmName": null,
    "hot": null,
-   "sourceCount": 1
+   "sourceCount": 2
   },
   {
    "company": "Siemens",
-   "title": "Software Development Intern - Simulation and Test Solutions",
+   "title": "Software Development Intern, Simulation and Test Solutions",
    "locations": [
-    "Remote in USA"
+    "Remote",
+    "United States"
    ],
-   "url": "https://siemens.avature.net/en_US/externaljobs/JobDetail/531928",
+   "url": "https://go.vansh.nyc/29l",
    "active": true,
    "posted": 1798213622000,
-   "season": "Summer 2027",
-   "source": "simplify",
+   "season": "Summer",
+   "source": "vansh",
    "key": "siemens::software development  simulation and test solutions",
    "sources": [
+    "vansh",
     "simplify"
    ],
    "watched": false,
    "firmId": null,
    "firmName": null,
    "hot": null,
-   "sourceCount": 1
+   "sourceCount": 2
   },
   {
    "company": "Siemens",
-   "title": "AI Software Developer Intern - T&I",
+   "title": "AI Software Developer Intern, T&I",
    "locations": [
     "Mason, OH"
    ],
-   "url": "https://siemens.avature.net/en_US/externaljobs/JobDetail/531443",
+   "url": "https://go.vansh.nyc/29q",
    "active": true,
    "posted": 1798213621000,
-   "season": "Summer 2027",
-   "source": "simplify",
+   "season": "Summer",
+   "source": "vansh",
    "key": "siemens::ai software developer  ti",
    "sources": [
+    "vansh",
     "simplify"
    ],
    "watched": false,
    "firmId": null,
    "firmName": null,
    "hot": null,
-   "sourceCount": 1
+   "sourceCount": 2
   },
   {
    "company": "Siemens",
-   "title": "Software Engineer Intern - Product Engineering Software",
+   "title": "Software Engineer Intern, Product Engineering Software",
    "locations": [
     "Costa Mesa, CA"
    ],
-   "url": "https://siemens.avature.net/en_US/externaljobs/JobDetail/532917",
+   "url": "https://go.vansh.nyc/29k",
    "active": true,
    "posted": 1798213620000,
-   "season": "Summer 2027",
-   "source": "simplify",
+   "season": "Summer",
+   "source": "vansh",
    "key": "siemens::software engineer  product engineering software",
    "sources": [
+    "vansh",
     "simplify"
    ],
    "watched": false,
    "firmId": null,
    "firmName": null,
    "hot": null,
-   "sourceCount": 1
+   "sourceCount": 2
   },
   {
    "company": "Shape Corp",
@@ -823,45 +1470,47 @@
   },
   {
    "company": "Siemens",
-   "title": "Software Developer Intern - Lifecycle Collaboration Software",
+   "title": "Software Developer Intern, Lifecycle Collaboration Software",
    "locations": [
     "Mason, OH"
    ],
-   "url": "https://siemens.avature.net/en_US/externaljobs/JobDetail/531442",
+   "url": "https://go.vansh.nyc/29j",
    "active": true,
    "posted": 1798212995000,
-   "season": "Summer 2027",
-   "source": "simplify",
+   "season": "Summer",
+   "source": "vansh",
    "key": "siemens::software developer  lifecycle collaboration software",
    "sources": [
+    "vansh",
     "simplify"
    ],
    "watched": false,
    "firmId": null,
    "firmName": null,
    "hot": null,
-   "sourceCount": 1
+   "sourceCount": 2
   },
   {
    "company": "Siemens",
-   "title": "Software Development Intern - LCS",
+   "title": "Software Development Intern, LCS",
    "locations": [
     "Mason, OH"
    ],
-   "url": "https://siemens.avature.net/en_US/externaljobs/JobDetail/532095",
+   "url": "https://go.vansh.nyc/29i",
    "active": true,
    "posted": 1798212994000,
-   "season": "Summer 2027",
-   "source": "simplify",
+   "season": "Summer",
+   "source": "vansh",
    "key": "siemens::software development  lcs",
    "sources": [
+    "vansh",
     "simplify"
    ],
    "watched": false,
    "firmId": null,
    "firmName": null,
    "hot": null,
-   "sourceCount": 1
+   "sourceCount": 2
   },
   {
    "company": "Southern First Bank",
@@ -869,20 +1518,21 @@
    "locations": [
     "Greenville, SC"
    ],
-   "url": "https://recruiting.ultipro.com/SOU1058STHFB/JobBoard/b8b7c928-dd5d-4f4f-8102-d638e3535b37/OpportunityDetail?opportunityId=8749e045-f524-42bf-8304-317c9a193321",
+   "url": "https://go.vansh.nyc/29h",
    "active": true,
    "posted": 1798212835000,
-   "season": "Summer 2027",
-   "source": "simplify",
+   "season": "Summer",
+   "source": "vansh",
    "key": "southern first bank::developmentprogramming",
    "sources": [
+    "vansh",
     "simplify"
    ],
    "watched": false,
    "firmId": null,
    "firmName": null,
    "hot": null,
-   "sourceCount": 1
+   "sourceCount": 2
   },
   {
    "company": "Brady",
@@ -1117,6 +1767,69 @@
    "sourceCount": 2
   },
   {
+   "company": "ASICS",
+   "title": "Sales AI and Analytics Intern",
+   "locations": [
+    "Irvine, CA"
+   ],
+   "url": "https://go.vansh.nyc/29A",
+   "active": true,
+   "posted": 1798120720000,
+   "season": "Summer",
+   "source": "vansh",
+   "key": "asics::sales ai and analytics",
+   "sources": [
+    "vansh"
+   ],
+   "watched": false,
+   "firmId": null,
+   "firmName": null,
+   "hot": null,
+   "sourceCount": 1
+  },
+  {
+   "company": "Chartway Federal Credit Union",
+   "title": "Core Developer Intern",
+   "locations": [
+    "Virginia Beach, VA"
+   ],
+   "url": "https://go.vansh.nyc/29X",
+   "active": true,
+   "posted": 1798092000000,
+   "season": "Summer",
+   "source": "vansh",
+   "key": "chartway federal credit union::core developer",
+   "sources": [
+    "vansh"
+   ],
+   "watched": false,
+   "firmId": null,
+   "firmName": null,
+   "hot": null,
+   "sourceCount": 1
+  },
+  {
+   "company": "Linde",
+   "title": "Generative Artificial Intelligence & Machine Learning Intern",
+   "locations": [
+    "Tonawanda, NY"
+   ],
+   "url": "https://go.vansh.nyc/29z",
+   "active": true,
+   "posted": 1798090532000,
+   "season": "Summer",
+   "source": "vansh",
+   "key": "linde::generative artificial intelligence machine learning",
+   "sources": [
+    "vansh"
+   ],
+   "watched": false,
+   "firmId": null,
+   "firmName": null,
+   "hot": null,
+   "sourceCount": 1
+  },
+  {
    "company": "ByteDance",
    "title": "Software Engineer Project Intern, AI Agent Security",
    "locations": [
@@ -1128,6 +1841,27 @@
    "season": "Summer",
    "source": "vansh",
    "key": "bytedance::software engineer project  ai agent security",
+   "sources": [
+    "vansh"
+   ],
+   "watched": false,
+   "firmId": null,
+   "firmName": null,
+   "hot": null,
+   "sourceCount": 1
+  },
+  {
+   "company": "Dalio Family Office",
+   "title": "Data & AI Intern",
+   "locations": [
+    "New York, NY"
+   ],
+   "url": "https://go.vansh.nyc/29x",
+   "active": true,
+   "posted": 1798073276000,
+   "season": "Summer",
+   "source": "vansh",
+   "key": "dalio family office::data ai",
    "sources": [
     "vansh"
    ],
@@ -1806,6 +2540,27 @@
    "firmName": null,
    "hot": null,
    "sourceCount": 2
+  },
+  {
+   "company": "Booz Allen Hamilton",
+   "title": "Hardware Test Engineer Intern",
+   "locations": [
+    "Rome, NY"
+   ],
+   "url": "https://go.vansh.nyc/29C",
+   "active": true,
+   "posted": 1797984000000,
+   "season": "Summer",
+   "source": "vansh",
+   "key": "booz allen hamilton::hardware test engineer",
+   "sources": [
+    "vansh"
+   ],
+   "watched": false,
+   "firmId": null,
+   "firmName": null,
+   "hot": null,
+   "sourceCount": 1
   },
   {
    "company": "Adobe",
@@ -2821,6 +3576,29 @@
    "sourceCount": 2
   },
   {
+   "company": "Bloom Energy",
+   "title": "System Test Engineering Software Intern",
+   "locations": [
+    "Fremont, CA"
+   ],
+   "url": "https://go.vansh.nyc/29t",
+   "active": true,
+   "posted": 1797897600000,
+   "season": "Summer",
+   "source": "vansh",
+   "key": "bloom energy::system test engineering software",
+   "sources": [
+    "vansh",
+    "simplify",
+    "speedy"
+   ],
+   "watched": false,
+   "firmId": null,
+   "firmName": null,
+   "hot": null,
+   "sourceCount": 3
+  },
+  {
    "company": "National Laboratory of the Rockies",
    "title": "Graduate Intern: Quantum Computing Emulation for Optimization",
    "locations": [
@@ -2903,28 +3681,6 @@
    "firmName": null,
    "hot": null,
    "sourceCount": 1
-  },
-  {
-   "company": "Bloom Energy",
-   "title": "System Test Engineering Software Intern",
-   "locations": [
-    "Fremont, CA"
-   ],
-   "url": "https://bloomenergy.wd1.myworkdayjobs.com/bloomenergycareers/job/Fremont-California/System-Test-Engineering-Software-Intern_JR-25946",
-   "active": true,
-   "posted": 1797897600000,
-   "season": "Summer 2027",
-   "source": "simplify",
-   "key": "bloom energy::system test engineering software",
-   "sources": [
-    "simplify",
-    "speedy"
-   ],
-   "watched": false,
-   "firmId": null,
-   "firmName": null,
-   "hot": null,
-   "sourceCount": 2
   },
   {
    "company": "Sierra Nevada Corporation",
@@ -3018,7 +3774,7 @@
     "Woodbridge Township, NJ"
    ],
    "url": "https://myjobs.adp.com/bessemer/job/5001244571500",
-   "active": false,
+   "active": true,
    "posted": 1797896139000,
    "season": "Summer 2027",
    "source": "simplify",
@@ -3791,7 +4547,7 @@
    ],
    "url": "https://www.uber.com/global/en/careers/list/306243",
    "active": true,
-   "posted": 1797783346743,
+   "posted": 1797715575152,
    "season": "",
    "source": "speedy",
    "key": "uber::software engineering  phd",
@@ -3882,6 +4638,27 @@
    "key": "spectrum brands::ai automation development",
    "sources": [
     "vansh"
+   ],
+   "watched": false,
+   "firmId": null,
+   "firmName": null,
+   "hot": null,
+   "sourceCount": 1
+  },
+  {
+   "company": "SetPoint Medical",
+   "title": "Software/Firmware Engineer Intern/Co-op",
+   "locations": [
+    "Valencia, Santa Clarita, CA"
+   ],
+   "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4746318",
+   "active": true,
+   "posted": 1797657348000,
+   "season": "Summer 2027",
+   "source": "simplify",
+   "key": "setpoint medical::softwarefirmware engineer coop",
+   "sources": [
+    "simplify"
    ],
    "watched": false,
    "firmId": null,
@@ -10579,27 +11356,6 @@
    "sourceCount": 1
   },
   {
-   "company": "Amazon",
-   "title": "Cloud Hardware Development Engineer Intern - Mechanical/Thermal - Annapurna Labs - 2027",
-   "locations": [
-    "Austin, TX"
-   ],
-   "url": "https://www.amazon.jobs/jobs/10628679/apply",
-   "active": true,
-   "posted": 1797092146743,
-   "season": "",
-   "source": "speedy",
-   "key": "amazon::cloud hardware development engineer  mechanicalthermal annapurna labs",
-   "sources": [
-    "speedy"
-   ],
-   "watched": true,
-   "firmId": "amazon",
-   "firmName": "Amazon",
-   "hot": false,
-   "sourceCount": 1
-  },
-  {
    "company": "Terranova",
    "title": "Embedded Systems Engineer Intern",
    "locations": [
@@ -10745,6 +11501,27 @@
    "firmId": null,
    "firmName": null,
    "hot": null,
+   "sourceCount": 1
+  },
+  {
+   "company": "Amazon",
+   "title": "Cloud Hardware Development Engineer Intern - Mechanical/Thermal - Annapurna Labs - 2027",
+   "locations": [
+    "Austin, TX"
+   ],
+   "url": "https://www.amazon.jobs/jobs/10628679/apply",
+   "active": true,
+   "posted": 1797024375152,
+   "season": "",
+   "source": "speedy",
+   "key": "amazon::cloud hardware development engineer  mechanicalthermal annapurna labs",
+   "sources": [
+    "speedy"
+   ],
+   "watched": true,
+   "firmId": "amazon",
+   "firmName": "Amazon",
+   "hot": false,
    "sourceCount": 1
   },
   {
@@ -10933,27 +11710,6 @@
    "key": "rocket lab corporation::flight software",
    "sources": [
     "simplify"
-   ],
-   "watched": false,
-   "firmId": null,
-   "firmName": null,
-   "hot": null,
-   "sourceCount": 1
-  },
-  {
-   "company": "Salesforce",
-   "title": "Summer 2027 Intern - DevOps Engineer - Security & Government",
-   "locations": [
-    "California, USA"
-   ],
-   "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/external_career_site/job/California---San-Francisco/Summer-2027-Intern---DevOps-Engineer---Security---Government_JR364927-2",
-   "active": true,
-   "posted": 1797005746743,
-   "season": "",
-   "source": "speedy",
-   "key": "salesforce::devops engineer security government",
-   "sources": [
-    "speedy"
    ],
    "watched": false,
    "firmId": null,
@@ -12115,6 +12871,27 @@
    "sourceCount": 1
   },
   {
+   "company": "Salesforce",
+   "title": "Summer 2027 Intern - DevOps Engineer - Security & Government",
+   "locations": [
+    "California, USA"
+   ],
+   "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/external_career_site/job/California---San-Francisco/Summer-2027-Intern---DevOps-Engineer---Security---Government_JR364927-2",
+   "active": true,
+   "posted": 1796937975152,
+   "season": "",
+   "source": "speedy",
+   "key": "salesforce::devops engineer security government",
+   "sources": [
+    "speedy"
+   ],
+   "watched": false,
+   "firmId": null,
+   "firmName": null,
+   "hot": null,
+   "sourceCount": 1
+  },
+  {
    "company": "PACCAR Technical Center",
    "title": "Vehicle Software and Diagnostics Engineer Intern",
    "locations": [
@@ -12318,13 +13095,14 @@
    "key": "winklevoss capital::software engineering",
    "sources": [
     "vansh",
+    "speedy",
     "zshah"
    ],
    "watched": false,
    "firmId": null,
    "firmName": null,
    "hot": null,
-   "sourceCount": 2
+   "sourceCount": 3
   },
   {
    "company": "ClearEdge",
@@ -16912,27 +17690,6 @@
    "sourceCount": 1
   },
   {
-   "company": "Microsoft",
-   "title": "Software Engineer: Intern Opportunities for University Students - CoreAI - Redmond - WA",
-   "locations": [
-    "Redmond, WA"
-   ],
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557114913",
-   "active": true,
-   "posted": 1796487346743,
-   "season": "",
-   "source": "speedy",
-   "key": "microsoft::software engineer  opportunities for university students coreai redmond wa",
-   "sources": [
-    "speedy"
-   ],
-   "watched": true,
-   "firmId": "microsoft",
-   "firmName": "Microsoft",
-   "hot": false,
-   "sourceCount": 1
-  },
-  {
    "company": "Seven Research",
    "title": "Machine Learning Engineer Intern",
    "locations": [
@@ -17324,6 +18081,27 @@
    "sourceCount": 1
   },
   {
+   "company": "Microsoft",
+   "title": "Software Engineer: Intern Opportunities for University Students - CoreAI - Redmond - WA",
+   "locations": [
+    "Redmond, WA"
+   ],
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557114913",
+   "active": true,
+   "posted": 1796419575152,
+   "season": "",
+   "source": "speedy",
+   "key": "microsoft::software engineer  opportunities for university students coreai redmond wa",
+   "sources": [
+    "speedy"
+   ],
+   "watched": true,
+   "firmId": "microsoft",
+   "firmName": "Microsoft",
+   "hot": false,
+   "sourceCount": 1
+  },
+  {
    "company": "TerraPower",
    "title": "AI Developer Intern, HR Technology and Workforce Intelligence",
    "locations": [
@@ -17520,69 +18298,6 @@
    "sourceCount": 1
   },
   {
-   "company": "Rivian",
-   "title": "Software Engineering Intern - Connected Systems - May/June - December 2027",
-   "locations": [
-    "Irvine, CA"
-   ],
-   "url": "https://jobs.ashbyhq.com/rivianvw.tech/220a440e-5298-4450-a00d-a4fb6391c1d6",
-   "active": true,
-   "posted": 1796400946743,
-   "season": "",
-   "source": "speedy",
-   "key": "rivian::software engineering  connected systems mayjune december",
-   "sources": [
-    "speedy"
-   ],
-   "watched": false,
-   "firmId": null,
-   "firmName": null,
-   "hot": null,
-   "sourceCount": 1
-  },
-  {
-   "company": "Rivian",
-   "title": "Software Engineering Intern - Applications - Infotainment & Mobile - May/June - December 2027",
-   "locations": [
-    "Irvine, CA"
-   ],
-   "url": "https://jobs.ashbyhq.com/rivianvw.tech/046d2458-3f89-4745-ab71-1f9936788fd4",
-   "active": true,
-   "posted": 1796400946743,
-   "season": "",
-   "source": "speedy",
-   "key": "rivian::software engineering  applications infotainment mobile mayjune december",
-   "sources": [
-    "speedy"
-   ],
-   "watched": false,
-   "firmId": null,
-   "firmName": null,
-   "hot": null,
-   "sourceCount": 1
-  },
-  {
-   "company": "Rivian",
-   "title": "Software Engineering Intern - Vehicle Controls - May/June - December 2027",
-   "locations": [
-    "Irvine, CA"
-   ],
-   "url": "https://jobs.ashbyhq.com/rivianvw.tech/45c38077-8bc0-43d2-aae6-e4602a7102d4",
-   "active": true,
-   "posted": 1796400946743,
-   "season": "",
-   "source": "speedy",
-   "key": "rivian::software engineering  vehicle controls mayjune december",
-   "sources": [
-    "speedy"
-   ],
-   "watched": false,
-   "firmId": null,
-   "firmName": null,
-   "hot": null,
-   "sourceCount": 1
-  },
-  {
    "company": "Chick-fil-A",
    "title": "Digital Transformation and Technology Software Engineer Intern",
    "locations": [
@@ -17708,29 +18423,6 @@
    "firmName": null,
    "hot": null,
    "sourceCount": 1
-  },
-  {
-   "company": "Amazon",
-   "title": "Software Engineering Intern",
-   "locations": [
-    "San Francisco, CA"
-   ],
-   "url": "https://go.vansh.nyc/1Sa",
-   "active": true,
-   "posted": 1796342400000,
-   "season": "Summer",
-   "source": "vansh",
-   "key": "amazon::software engineering",
-   "sources": [
-    "vansh",
-    "speedy",
-    "zshah"
-   ],
-   "watched": true,
-   "firmId": "amazon",
-   "firmName": "Amazon",
-   "hot": false,
-   "sourceCount": 3
   },
   {
    "company": "Invitation Homes",
@@ -18456,6 +19148,92 @@
    "sourceCount": 1
   },
   {
+   "company": "Amazon",
+   "title": "Software Engineering Intern",
+   "locations": [
+    "San Francisco, CA"
+   ],
+   "url": "https://go.vansh.nyc/1Sa",
+   "active": true,
+   "posted": 1796333175152,
+   "season": "Summer",
+   "source": "vansh",
+   "key": "amazon::software engineering",
+   "sources": [
+    "vansh",
+    "speedy",
+    "zshah"
+   ],
+   "watched": true,
+   "firmId": "amazon",
+   "firmName": "Amazon",
+   "hot": false,
+   "sourceCount": 3
+  },
+  {
+   "company": "Rivian",
+   "title": "Software Engineering Intern - Connected Systems - May/June - December 2027",
+   "locations": [
+    "Irvine, CA"
+   ],
+   "url": "https://jobs.ashbyhq.com/rivianvw.tech/220a440e-5298-4450-a00d-a4fb6391c1d6",
+   "active": true,
+   "posted": 1796333175152,
+   "season": "",
+   "source": "speedy",
+   "key": "rivian::software engineering  connected systems mayjune december",
+   "sources": [
+    "speedy"
+   ],
+   "watched": false,
+   "firmId": null,
+   "firmName": null,
+   "hot": null,
+   "sourceCount": 1
+  },
+  {
+   "company": "Rivian",
+   "title": "Software Engineering Intern - Applications - Infotainment & Mobile - May/June - December 2027",
+   "locations": [
+    "Irvine, CA"
+   ],
+   "url": "https://jobs.ashbyhq.com/rivianvw.tech/046d2458-3f89-4745-ab71-1f9936788fd4",
+   "active": true,
+   "posted": 1796333175152,
+   "season": "",
+   "source": "speedy",
+   "key": "rivian::software engineering  applications infotainment mobile mayjune december",
+   "sources": [
+    "speedy"
+   ],
+   "watched": false,
+   "firmId": null,
+   "firmName": null,
+   "hot": null,
+   "sourceCount": 1
+  },
+  {
+   "company": "Rivian",
+   "title": "Software Engineering Intern - Vehicle Controls - May/June - December 2027",
+   "locations": [
+    "Irvine, CA"
+   ],
+   "url": "https://jobs.ashbyhq.com/rivianvw.tech/45c38077-8bc0-43d2-aae6-e4602a7102d4",
+   "active": true,
+   "posted": 1796333175152,
+   "season": "",
+   "source": "speedy",
+   "key": "rivian::software engineering  vehicle controls mayjune december",
+   "sources": [
+    "speedy"
+   ],
+   "watched": false,
+   "firmId": null,
+   "firmName": null,
+   "hot": null,
+   "sourceCount": 1
+  },
+  {
    "company": "STARKEY DE MÉXICO S.A. DE C.V.",
    "title": "Systems Engineering Intern",
    "locations": [
@@ -18666,6 +19444,28 @@
    "firmName": null,
    "hot": null,
    "sourceCount": 1
+  },
+  {
+   "company": "WoodmenLife",
+   "title": "Software Engineer Intern",
+   "locations": [
+    "Omaha, NE"
+   ],
+   "url": "https://jobs.dayforcehcm.com/en-US/woodmenlife/CANDIDATEPORTAL/jobs/3007",
+   "active": true,
+   "posted": 1796277600000,
+   "season": "Summer 2027",
+   "source": "simplify",
+   "key": "woodmenlife::software engineer",
+   "sources": [
+    "simplify",
+    "speedy"
+   ],
+   "watched": false,
+   "firmId": null,
+   "firmName": null,
+   "hot": null,
+   "sourceCount": 2
   },
   {
    "company": "GoFundMe",
@@ -21354,13 +22154,14 @@
    "source": "vansh",
    "key": "asml::firmware engineer",
    "sources": [
-    "vansh"
+    "vansh",
+    "speedy"
    ],
    "watched": false,
    "firmId": null,
    "firmName": null,
    "hot": null,
-   "sourceCount": 1
+   "sourceCount": 2
   },
   {
    "company": "SharkNinja",
@@ -21477,27 +22278,6 @@
    "firmId": null,
    "firmName": null,
    "hot": null,
-   "sourceCount": 1
-  },
-  {
-   "company": "NVIDIA",
-   "title": "Developer Relationship Management Intern - NVIDIA DRIVE Automotive - Summer 2027",
-   "locations": [
-    "Santa Clara, CA"
-   ],
-   "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/US-CA-Santa-Clara/Developer-Relationship-Management-Intern--NVIDIA-DRIVE-Automotive---Summer-2027_JR2029332",
-   "active": true,
-   "posted": 1796141746743,
-   "season": "",
-   "source": "speedy",
-   "key": "nvidia::developer relationship management  nvidia drive automotive",
-   "sources": [
-    "speedy"
-   ],
-   "watched": true,
-   "firmId": "nvidia",
-   "firmName": "NVIDIA",
-   "hot": false,
    "sourceCount": 1
   },
   {
@@ -22398,13 +23178,14 @@
    "key": "solidigm::ai software engineer",
    "sources": [
     "vansh",
+    "speedy",
     "zshah"
    ],
    "watched": false,
    "firmId": null,
    "firmName": null,
    "hot": null,
-   "sourceCount": 2
+   "sourceCount": 3
   },
   {
    "company": "Space Dynamics Laboratory",
@@ -22532,6 +23313,27 @@
    "firmId": null,
    "firmName": null,
    "hot": null,
+   "sourceCount": 1
+  },
+  {
+   "company": "NVIDIA",
+   "title": "Developer Relationship Management Intern - NVIDIA DRIVE Automotive - Summer 2027",
+   "locations": [
+    "Santa Clara, CA"
+   ],
+   "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/US-CA-Santa-Clara/Developer-Relationship-Management-Intern--NVIDIA-DRIVE-Automotive---Summer-2027_JR2029332",
+   "active": true,
+   "posted": 1796073975152,
+   "season": "",
+   "source": "speedy",
+   "key": "nvidia::developer relationship management  nvidia drive automotive",
+   "sources": [
+    "speedy"
+   ],
+   "watched": true,
+   "firmId": "nvidia",
+   "firmName": "NVIDIA",
+   "hot": false,
    "sourceCount": 1
   },
   {
@@ -24184,27 +24986,6 @@
    "sourceCount": 1
   },
   {
-   "company": "Carrier Global",
-   "title": "Software & Controls Engineering Intern",
-   "locations": [
-    "Charlotte, NC"
-   ],
-   "url": "https://go.vansh.nyc/1Js",
-   "active": false,
-   "posted": 1795638862000,
-   "season": "Summer",
-   "source": "vansh",
-   "key": "carrier global::software controls engineering",
-   "sources": [
-    "vansh"
-   ],
-   "watched": false,
-   "firmId": null,
-   "firmName": null,
-   "hot": null,
-   "sourceCount": 1
-  },
-  {
    "company": "Coinbase",
    "title": "Security Engineer Intern",
    "locations": [
@@ -24227,27 +25008,6 @@
    "sourceCount": 2
   },
   {
-   "company": "Best Egg",
-   "title": "Software Engineering Intern",
-   "locations": [
-    "Wilmington, DE"
-   ],
-   "url": "https://go.vansh.nyc/1JF",
-   "active": false,
-   "posted": 1795637758000,
-   "season": "Summer",
-   "source": "vansh",
-   "key": "best egg::software engineering",
-   "sources": [
-    "vansh"
-   ],
-   "watched": false,
-   "firmId": null,
-   "firmName": null,
-   "hot": null,
-   "sourceCount": 1
-  },
-  {
    "company": "HII",
    "title": "DevOps Engineer Intern",
    "locations": [
@@ -24259,48 +25019,6 @@
    "season": "Summer",
    "source": "vansh",
    "key": "hii::devops engineer",
-   "sources": [
-    "vansh"
-   ],
-   "watched": false,
-   "firmId": null,
-   "firmName": null,
-   "hot": null,
-   "sourceCount": 1
-  },
-  {
-   "company": "Xona Space Systems",
-   "title": "Software Engineering (Engineering Productivity) Intern",
-   "locations": [
-    "Burlingame, California"
-   ],
-   "url": "https://jobs.ashbyhq.com/xona-space/d3549244-52e2-4894-87f9-99fc8cbe26ab",
-   "active": false,
-   "posted": 1795635147143,
-   "season": "Not stated",
-   "source": "zshah",
-   "key": "xona space systems::software engineering engineering productivity",
-   "sources": [
-    "zshah"
-   ],
-   "watched": false,
-   "firmId": null,
-   "firmName": null,
-   "hot": null,
-   "sourceCount": 1
-  },
-  {
-   "company": "Xona Space",
-   "title": "Software Engineering Intern, Engineering Productivity",
-   "locations": [
-    "Burlingame, CA"
-   ],
-   "url": "https://go.vansh.nyc/1Jx",
-   "active": false,
-   "posted": 1795635147000,
-   "season": "Summer",
-   "source": "vansh",
-   "key": "xona space::software engineering  engineering productivity",
    "sources": [
     "vansh"
    ],
@@ -24485,28 +25203,6 @@
    "sourceCount": 1
   },
   {
-   "company": "Lightmatter",
-   "title": "Firmware Intern",
-   "locations": [
-    "Boston, MA"
-   ],
-   "url": "https://boards.greenhouse.io/lightmatter/jobs/5492829008",
-   "active": false,
-   "posted": 1795626667000,
-   "season": "Summer 2027",
-   "source": "simplify",
-   "key": "lightmatter::firmware",
-   "sources": [
-    "simplify",
-    "zshah"
-   ],
-   "watched": false,
-   "firmId": null,
-   "firmName": null,
-   "hot": null,
-   "sourceCount": 2
-  },
-  {
    "company": "Draper",
    "title": "Cyber Effects Engineering Intern",
    "locations": [
@@ -24626,28 +25322,6 @@
    "season": "Summer",
    "source": "vansh",
    "key": "apex technology inc::flight software engineering",
-   "sources": [
-    "vansh"
-   ],
-   "watched": false,
-   "firmId": null,
-   "firmName": null,
-   "hot": null,
-   "sourceCount": 1
-  },
-  {
-   "company": "Jabil",
-   "title": "Data Scientist Intern",
-   "locations": [
-    "St. Petersburg, FL",
-    "Tampa, FL"
-   ],
-   "url": "https://go.vansh.nyc/1Jo",
-   "active": false,
-   "posted": 1795624740000,
-   "season": "Summer",
-   "source": "vansh",
-   "key": "jabil::data scientist",
    "sources": [
     "vansh"
    ],
@@ -26596,48 +27270,6 @@
    "sourceCount": 1
   },
   {
-   "company": "ASRC Federal",
-   "title": "Super Intelligence Engineering Intern",
-   "locations": [
-    "Aberdeen Proving Ground, MD"
-   ],
-   "url": "https://jobs.dayforcehcm.com/en-US/asrcfh/candidateportal/jobs/31988",
-   "active": true,
-   "posted": 1795410000000,
-   "season": "Summer 2027",
-   "source": "simplify",
-   "key": "asrc federal::super intelligence engineering",
-   "sources": [
-    "simplify"
-   ],
-   "watched": false,
-   "firmId": null,
-   "firmName": null,
-   "hot": null,
-   "sourceCount": 1
-  },
-  {
-   "company": "ASRC Federal",
-   "title": "Software Development Intern - Data Applications",
-   "locations": [
-    "Aberdeen Proving Ground, MD"
-   ],
-   "url": "https://jobs.dayforcehcm.com/en-US/asrcfh/candidateportal/jobs/31986",
-   "active": true,
-   "posted": 1795410000000,
-   "season": "Summer 2027",
-   "source": "simplify",
-   "key": "asrc federal::software development  data applications",
-   "sources": [
-    "simplify"
-   ],
-   "watched": false,
-   "firmId": null,
-   "firmName": null,
-   "hot": null,
-   "sourceCount": 1
-  },
-  {
    "company": "MITRE",
    "title": "Generative and Agentic AI Intern",
    "locations": [
@@ -27798,27 +28430,6 @@
    "firmId": null,
    "firmName": null,
    "hot": null,
-   "sourceCount": 1
-  },
-  {
-   "company": "Microsoft",
-   "title": "Research Intern - AI Software Systems",
-   "locations": [
-    "Redmond, WA"
-   ],
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557075527",
-   "active": true,
-   "posted": 1795191346743,
-   "season": "",
-   "source": "speedy",
-   "key": "microsoft::research  ai software systems",
-   "sources": [
-    "speedy"
-   ],
-   "watched": true,
-   "firmId": "microsoft",
-   "firmName": "Microsoft",
-   "hot": false,
    "sourceCount": 1
   },
   {
@@ -29371,6 +29982,27 @@
    "sourceCount": 1
   },
   {
+   "company": "Microsoft",
+   "title": "Research Intern - AI Software Systems",
+   "locations": [
+    "Redmond, WA"
+   ],
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557075527",
+   "active": true,
+   "posted": 1795123575152,
+   "season": "",
+   "source": "speedy",
+   "key": "microsoft::research  ai software systems",
+   "sources": [
+    "speedy"
+   ],
+   "watched": true,
+   "firmId": "microsoft",
+   "firmName": "Microsoft",
+   "hot": false,
+   "sourceCount": 1
+  },
+  {
    "company": "PTC",
    "title": "Full-Stack Engineering Intern, Cloud Data Management (CAD)",
    "locations": [
@@ -30473,6 +31105,27 @@
    "season": "Summer",
    "source": "vansh",
    "key": "lumentum::sw developer support  program management office",
+   "sources": [
+    "vansh"
+   ],
+   "watched": false,
+   "firmId": null,
+   "firmName": null,
+   "hot": null,
+   "sourceCount": 1
+  },
+  {
+   "company": "Nabors",
+   "title": "AI Center of Excellence Intern",
+   "locations": [
+    "Houston, TX"
+   ],
+   "url": "https://go.vansh.nyc/29w",
+   "active": true,
+   "posted": 1794953679000,
+   "season": "Summer",
+   "source": "vansh",
+   "key": "nabors::ai center of excellence",
    "sources": [
     "vansh"
    ],
@@ -31821,27 +32474,6 @@
    "sourceCount": 1
   },
   {
-   "company": "Microsoft",
-   "title": "Research Intern - MSR Software-Hardware Co-design",
-   "locations": [
-    "Redmond, WA"
-   ],
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557073455",
-   "active": true,
-   "posted": 1794759346743,
-   "season": "",
-   "source": "speedy",
-   "key": "microsoft::research  msr softwarehardware codesign",
-   "sources": [
-    "speedy"
-   ],
-   "watched": true,
-   "firmId": "microsoft",
-   "firmName": "Microsoft",
-   "hot": false,
-   "sourceCount": 1
-  },
-  {
    "company": "Northwell Health",
    "title": "Emerging Technology & AI Internship",
    "locations": [
@@ -31860,6 +32492,27 @@
    "firmId": null,
    "firmName": null,
    "hot": null,
+   "sourceCount": 1
+  },
+  {
+   "company": "Microsoft",
+   "title": "Research Intern - MSR Software-Hardware Co-design",
+   "locations": [
+    "Redmond, WA"
+   ],
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557073455",
+   "active": true,
+   "posted": 1794691575152,
+   "season": "",
+   "source": "speedy",
+   "key": "microsoft::research  msr softwarehardware codesign",
+   "sources": [
+    "speedy"
+   ],
+   "watched": true,
+   "firmId": "microsoft",
+   "firmName": "Microsoft",
+   "hot": false,
    "sourceCount": 1
   },
   {
@@ -34190,27 +34843,6 @@
    "sourceCount": 1
   },
   {
-   "company": "Meta",
-   "title": "Research Intern — Neural Network Training and Hardware-Software Co-Design",
-   "locations": [
-    "Burlingame, CA"
-   ],
-   "url": "https://www.metacareers.com/jobs/1560905132724186",
-   "active": true,
-   "posted": 1794413746743,
-   "season": "",
-   "source": "speedy",
-   "key": "meta::research  neural network training and hardwaresoftware codesign",
-   "sources": [
-    "speedy"
-   ],
-   "watched": true,
-   "firmId": "meta",
-   "firmName": "Meta",
-   "hot": false,
-   "sourceCount": 1
-  },
-  {
    "company": "The Marzetti Company",
    "title": "AI Solutions Intern, Human Resources",
    "locations": [
@@ -34965,6 +35597,27 @@
    "firmName": null,
    "hot": null,
    "sourceCount": 2
+  },
+  {
+   "company": "Meta",
+   "title": "Research Intern — Neural Network Training and Hardware-Software Co-Design",
+   "locations": [
+    "Burlingame, CA"
+   ],
+   "url": "https://www.metacareers.com/jobs/1560905132724186",
+   "active": true,
+   "posted": 1794345975152,
+   "season": "",
+   "source": "speedy",
+   "key": "meta::research  neural network training and hardwaresoftware codesign",
+   "sources": [
+    "speedy"
+   ],
+   "watched": true,
+   "firmId": "meta",
+   "firmName": "Meta",
+   "hot": false,
+   "sourceCount": 1
   },
   {
    "company": "Judi Health",
@@ -36530,13 +37183,14 @@
    "key": "general dynamics mission systems::fullstack application development",
    "sources": [
     "vansh",
-    "simplify"
+    "simplify",
+    "speedy"
    ],
    "watched": false,
    "firmId": null,
    "firmName": null,
    "hot": null,
-   "sourceCount": 2
+   "sourceCount": 3
   },
   {
    "company": "Sharp Electronics",
@@ -36707,49 +37361,6 @@
    "key": "framatome::technical coop computer science engineering",
    "sources": [
     "vansh"
-   ],
-   "watched": false,
-   "firmId": null,
-   "firmName": null,
-   "hot": null,
-   "sourceCount": 1
-  },
-  {
-   "company": "Amazon",
-   "title": "Front-End Engineer Internship - 2027 - US",
-   "locations": [
-    "Seattle, WA"
-   ],
-   "url": "https://www.amazon.jobs/jobs/10609992/apply",
-   "active": true,
-   "posted": 1794068146743,
-   "season": "",
-   "source": "speedy",
-   "key": "amazon::frontend engineer   us",
-   "sources": [
-    "speedy",
-    "zshah"
-   ],
-   "watched": true,
-   "firmId": "amazon",
-   "firmName": "Amazon",
-   "hot": false,
-   "sourceCount": 2
-  },
-  {
-   "company": "TikTok",
-   "title": "Agentic AI Decision Platform Software Engineer - Intern - TikTok BRIC - 2027 Start - PhD",
-   "locations": [
-    "San Jose, CA"
-   ],
-   "url": "https://lifeattiktok.com/search/7705012688944810245",
-   "active": true,
-   "posted": 1794068146743,
-   "season": "",
-   "source": "speedy",
-   "key": "tiktok::agentic ai decision platform software engineer  tiktok bric  start phd",
-   "sources": [
-    "speedy"
    ],
    "watched": false,
    "firmId": null,
@@ -37081,6 +37692,49 @@
    "sourceCount": 1
   },
   {
+   "company": "Amazon",
+   "title": "Front-End Engineer Internship - 2027 - US",
+   "locations": [
+    "Seattle, WA"
+   ],
+   "url": "https://www.amazon.jobs/jobs/10609992/apply",
+   "active": true,
+   "posted": 1794000375152,
+   "season": "",
+   "source": "speedy",
+   "key": "amazon::frontend engineer   us",
+   "sources": [
+    "speedy",
+    "zshah"
+   ],
+   "watched": true,
+   "firmId": "amazon",
+   "firmName": "Amazon",
+   "hot": false,
+   "sourceCount": 2
+  },
+  {
+   "company": "TikTok",
+   "title": "Agentic AI Decision Platform Software Engineer - Intern - TikTok BRIC - 2027 Start - PhD",
+   "locations": [
+    "San Jose, CA"
+   ],
+   "url": "https://lifeattiktok.com/search/7705012688944810245",
+   "active": true,
+   "posted": 1794000375152,
+   "season": "",
+   "source": "speedy",
+   "key": "tiktok::agentic ai decision platform software engineer  tiktok bric  start phd",
+   "sources": [
+    "speedy"
+   ],
+   "watched": false,
+   "firmId": null,
+   "firmName": null,
+   "hot": null,
+   "sourceCount": 1
+  },
+  {
    "company": "Samsung",
    "title": "Care AI Data Analytic Intern",
    "locations": [
@@ -37287,48 +37941,6 @@
    "key": "danaher corporation::firmware engineer coop",
    "sources": [
     "vansh"
-   ],
-   "watched": false,
-   "firmId": null,
-   "firmName": null,
-   "hot": null,
-   "sourceCount": 1
-  },
-  {
-   "company": "Microsoft",
-   "title": "Research Intern - Research in Software Engineering - ML Systems - Agents",
-   "locations": [
-    "Redmond, WA"
-   ],
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557054069",
-   "active": true,
-   "posted": 1793981746743,
-   "season": "",
-   "source": "speedy",
-   "key": "microsoft::research  research in software engineering ml systems agents",
-   "sources": [
-    "speedy"
-   ],
-   "watched": true,
-   "firmId": "microsoft",
-   "firmName": "Microsoft",
-   "hot": false,
-   "sourceCount": 1
-  },
-  {
-   "company": "TikTok",
-   "title": "Software Engineer - Intern - TikTok Search - 2027 Start",
-   "locations": [
-    "San Jose, CA"
-   ],
-   "url": "https://lifeattiktok.com/search/7704696088079010053",
-   "active": true,
-   "posted": 1793981746743,
-   "season": "",
-   "source": "speedy",
-   "key": "tiktok::software engineer  tiktok search  start",
-   "sources": [
-    "speedy"
    ],
    "watched": false,
    "firmId": null,
@@ -38456,6 +39068,48 @@
    "sourceCount": 1
   },
   {
+   "company": "Microsoft",
+   "title": "Research Intern - Research in Software Engineering - ML Systems - Agents",
+   "locations": [
+    "Redmond, WA"
+   ],
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557054069",
+   "active": true,
+   "posted": 1793913975152,
+   "season": "",
+   "source": "speedy",
+   "key": "microsoft::research  research in software engineering ml systems agents",
+   "sources": [
+    "speedy"
+   ],
+   "watched": true,
+   "firmId": "microsoft",
+   "firmName": "Microsoft",
+   "hot": false,
+   "sourceCount": 1
+  },
+  {
+   "company": "TikTok",
+   "title": "Software Engineer - Intern - TikTok Search - 2027 Start",
+   "locations": [
+    "San Jose, CA"
+   ],
+   "url": "https://lifeattiktok.com/search/7704696088079010053",
+   "active": true,
+   "posted": 1793913975152,
+   "season": "",
+   "source": "speedy",
+   "key": "tiktok::software engineer  tiktok search  start",
+   "sources": [
+    "speedy"
+   ],
+   "watched": false,
+   "firmId": null,
+   "firmName": null,
+   "hot": null,
+   "sourceCount": 1
+  },
+  {
    "company": "Apex Technology, Inc.",
    "title": "Software Engineering Intern, Test & Automation",
    "locations": [
@@ -38938,13 +39592,14 @@
    "source": "vansh",
    "key": "tenet healthcare::data engineer",
    "sources": [
-    "vansh"
+    "vansh",
+    "simplify"
    ],
    "watched": false,
    "firmId": null,
    "firmName": null,
    "hot": null,
-   "sourceCount": 1
+   "sourceCount": 2
   },
   {
    "company": "PayPal",
@@ -42769,13 +43424,14 @@
    "source": "vansh",
    "key": "relling::robotics software engineering",
    "sources": [
-    "vansh"
+    "vansh",
+    "speedy"
    ],
    "watched": false,
    "firmId": null,
    "firmName": null,
    "hot": null,
-   "sourceCount": 1
+   "sourceCount": 2
   },
   {
    "company": "Ema",
@@ -43833,13 +44489,14 @@
    "key": "usafacts::ai software engineering",
    "sources": [
     "vansh",
+    "speedy",
     "zshah"
    ],
    "watched": false,
    "firmId": null,
    "firmName": null,
    "hot": null,
-   "sourceCount": 2
+   "sourceCount": 3
   },
   {
    "company": "HP Inc.",
@@ -46379,22 +47036,23 @@
    "company": "Hive Financial Systems",
    "title": "Software Internship-2027",
    "locations": [
-    "Atlanta, Georgia"
+    "Atlanta, GA"
    ],
    "url": "https://job-boards.greenhouse.io/hivefinancialsystems/jobs/5274887007",
    "active": true,
    "posted": 1793026080000,
-   "season": "Summer 2027",
-   "source": "zshah",
+   "season": "",
+   "source": "speedy",
    "key": "hive financial systems::software",
    "sources": [
+    "speedy",
     "zshah"
    ],
    "watched": false,
    "firmId": null,
    "firmName": null,
    "hot": null,
-   "sourceCount": 1
+   "sourceCount": 2
   },
   {
    "company": "General Dynamics Mission Systems, Inc.",
@@ -46975,111 +47633,6 @@
    "sourceCount": 3
   },
   {
-   "company": "Rivian",
-   "title": "Software Engineering Intern - Vehicle Controls - Summer 2027",
-   "locations": [
-    "Palo Alto, CA"
-   ],
-   "url": "https://jobs.ashbyhq.com/rivianvw.tech/cb3559f0-2514-45f1-8d36-a11fa1dded0c",
-   "active": true,
-   "posted": 1792858546743,
-   "season": "",
-   "source": "speedy",
-   "key": "rivian::software engineering  vehicle controls",
-   "sources": [
-    "speedy"
-   ],
-   "watched": false,
-   "firmId": null,
-   "firmName": null,
-   "hot": null,
-   "sourceCount": 1
-  },
-  {
-   "company": "Rivian",
-   "title": "Software Engineering Intern - Applications - Infotainment & Mobile - Summer 2027",
-   "locations": [
-    "Palo Alto, CA"
-   ],
-   "url": "https://jobs.ashbyhq.com/rivianvw.tech/7cc3dd48-631f-45ec-ae95-46c7cf05b160",
-   "active": true,
-   "posted": 1792858546743,
-   "season": "",
-   "source": "speedy",
-   "key": "rivian::software engineering  applications infotainment mobile",
-   "sources": [
-    "speedy"
-   ],
-   "watched": false,
-   "firmId": null,
-   "firmName": null,
-   "hot": null,
-   "sourceCount": 1
-  },
-  {
-   "company": "Rivian",
-   "title": "Software Engineering Intern - Connected Systems - Summer 2027",
-   "locations": [
-    "Palo Alto, CA"
-   ],
-   "url": "https://jobs.ashbyhq.com/rivianvw.tech/62e45b20-cbdc-4d16-9466-00bc158b7a7f",
-   "active": true,
-   "posted": 1792858546743,
-   "season": "",
-   "source": "speedy",
-   "key": "rivian::software engineering  connected systems",
-   "sources": [
-    "speedy"
-   ],
-   "watched": false,
-   "firmId": null,
-   "firmName": null,
-   "hot": null,
-   "sourceCount": 1
-  },
-  {
-   "company": "Rivian",
-   "title": "Software Engineering Intern - Embedded Platforms - Summer 2027",
-   "locations": [
-    "Palo Alto, CA"
-   ],
-   "url": "https://jobs.ashbyhq.com/rivianvw.tech/30c3af69-2dfc-4224-9abc-b2d9c0c41048",
-   "active": true,
-   "posted": 1792858546743,
-   "season": "",
-   "source": "speedy",
-   "key": "rivian::software engineering  embedded platforms",
-   "sources": [
-    "speedy"
-   ],
-   "watched": false,
-   "firmId": null,
-   "firmName": null,
-   "hot": null,
-   "sourceCount": 1
-  },
-  {
-   "company": "Twitch",
-   "title": "Undergrad Software Engineering Intern - Grad Year: Winter 2027",
-   "locations": [
-    "San Francisco, CA"
-   ],
-   "url": "https://job-boards.greenhouse.io/twitch/jobs/8886605002",
-   "active": true,
-   "posted": 1792858546743,
-   "season": "",
-   "source": "speedy",
-   "key": "twitch::undergrad software engineering  grad year",
-   "sources": [
-    "speedy"
-   ],
-   "watched": false,
-   "firmId": null,
-   "firmName": null,
-   "hot": null,
-   "sourceCount": 1
-  },
-  {
    "company": "Figure AI",
    "title": "Developer Productivity Intern",
    "locations": [
@@ -47203,6 +47756,111 @@
    "key": "multiply labs::software",
    "sources": [
     "vansh"
+   ],
+   "watched": false,
+   "firmId": null,
+   "firmName": null,
+   "hot": null,
+   "sourceCount": 1
+  },
+  {
+   "company": "Rivian",
+   "title": "Software Engineering Intern - Vehicle Controls - Summer 2027",
+   "locations": [
+    "Palo Alto, CA"
+   ],
+   "url": "https://jobs.ashbyhq.com/rivianvw.tech/cb3559f0-2514-45f1-8d36-a11fa1dded0c",
+   "active": true,
+   "posted": 1792790775152,
+   "season": "",
+   "source": "speedy",
+   "key": "rivian::software engineering  vehicle controls",
+   "sources": [
+    "speedy"
+   ],
+   "watched": false,
+   "firmId": null,
+   "firmName": null,
+   "hot": null,
+   "sourceCount": 1
+  },
+  {
+   "company": "Rivian",
+   "title": "Software Engineering Intern - Applications - Infotainment & Mobile - Summer 2027",
+   "locations": [
+    "Palo Alto, CA"
+   ],
+   "url": "https://jobs.ashbyhq.com/rivianvw.tech/7cc3dd48-631f-45ec-ae95-46c7cf05b160",
+   "active": true,
+   "posted": 1792790775152,
+   "season": "",
+   "source": "speedy",
+   "key": "rivian::software engineering  applications infotainment mobile",
+   "sources": [
+    "speedy"
+   ],
+   "watched": false,
+   "firmId": null,
+   "firmName": null,
+   "hot": null,
+   "sourceCount": 1
+  },
+  {
+   "company": "Rivian",
+   "title": "Software Engineering Intern - Connected Systems - Summer 2027",
+   "locations": [
+    "Palo Alto, CA"
+   ],
+   "url": "https://jobs.ashbyhq.com/rivianvw.tech/62e45b20-cbdc-4d16-9466-00bc158b7a7f",
+   "active": true,
+   "posted": 1792790775152,
+   "season": "",
+   "source": "speedy",
+   "key": "rivian::software engineering  connected systems",
+   "sources": [
+    "speedy"
+   ],
+   "watched": false,
+   "firmId": null,
+   "firmName": null,
+   "hot": null,
+   "sourceCount": 1
+  },
+  {
+   "company": "Rivian",
+   "title": "Software Engineering Intern - Embedded Platforms - Summer 2027",
+   "locations": [
+    "Palo Alto, CA"
+   ],
+   "url": "https://jobs.ashbyhq.com/rivianvw.tech/30c3af69-2dfc-4224-9abc-b2d9c0c41048",
+   "active": true,
+   "posted": 1792790775152,
+   "season": "",
+   "source": "speedy",
+   "key": "rivian::software engineering  embedded platforms",
+   "sources": [
+    "speedy"
+   ],
+   "watched": false,
+   "firmId": null,
+   "firmName": null,
+   "hot": null,
+   "sourceCount": 1
+  },
+  {
+   "company": "Twitch",
+   "title": "Undergrad Software Engineering Intern - Grad Year: Winter 2027",
+   "locations": [
+    "San Francisco, CA"
+   ],
+   "url": "https://job-boards.greenhouse.io/twitch/jobs/8886605002",
+   "active": true,
+   "posted": 1792790775152,
+   "season": "",
+   "source": "speedy",
+   "key": "twitch::undergrad software engineering  grad year",
+   "sources": [
+    "speedy"
    ],
    "watched": false,
    "firmId": null,
@@ -47656,29 +48314,6 @@
    "sourceCount": 2
   },
   {
-   "company": "ASML",
-   "title": "Application Software QA Engineer Intern",
-   "locations": [
-    "San Jose, CA"
-   ],
-   "url": "https://go.vansh.nyc/gY",
-   "active": true,
-   "posted": 1792713600000,
-   "season": "Summer",
-   "source": "vansh",
-   "key": "asml::application software qa engineer",
-   "sources": [
-    "vansh",
-    "speedy",
-    "zshah"
-   ],
-   "watched": false,
-   "firmId": null,
-   "firmName": null,
-   "hot": null,
-   "sourceCount": 3
-  },
-  {
    "company": "GlobalFoundries",
    "title": "Tapeout Engineer Intern, Tapeout Operations",
    "locations": [
@@ -48062,27 +48697,6 @@
    "key": "acuity::software engineer",
    "sources": [
     "vansh"
-   ],
-   "watched": false,
-   "firmId": null,
-   "firmName": null,
-   "hot": null,
-   "sourceCount": 1
-  },
-  {
-   "company": "Legence",
-   "title": "Software Development Intern - Summer 2027",
-   "locations": [
-    "Long Beach, CA"
-   ],
-   "url": "https://jobs.dayforcehcm.com/en-US/legence/studentportal/jobs/35127",
-   "active": true,
-   "posted": 1792663200000,
-   "season": "Summer 2027",
-   "source": "simplify",
-   "key": "legence::software development",
-   "sources": [
-    "simplify"
    ],
    "watched": false,
    "firmId": null,
@@ -48769,28 +49383,6 @@
    "sourceCount": 3
   },
   {
-   "company": "Hitachi",
-   "title": "Software Engineering Co-op",
-   "locations": [
-    "Liberty, SC"
-   ],
-   "url": "https://go.vansh.nyc/du",
-   "active": true,
-   "posted": 1792601555000,
-   "season": "Winter",
-   "source": "vansh",
-   "key": "hitachi::software engineering coop",
-   "sources": [
-    "vansh",
-    "speedy"
-   ],
-   "watched": false,
-   "firmId": null,
-   "firmName": null,
-   "hot": null,
-   "sourceCount": 2
-  },
-  {
    "company": "DP World",
    "title": "Network Engineering Intern",
    "locations": [
@@ -49233,27 +49825,6 @@
    "sourceCount": 2
   },
   {
-   "company": "Salesforce",
-   "title": "Summer 2027 Intern - Software Engineer - Security/Government",
-   "locations": [
-    "California, USA"
-   ],
-   "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/external_career_site/job/California---San-Francisco/Summer-2027-Intern---Software-Engineer--Security-Government-_JR364911-1",
-   "active": true,
-   "posted": 1792512946743,
-   "season": "",
-   "source": "speedy",
-   "key": "salesforce::software engineer securitygovernment",
-   "sources": [
-    "speedy"
-   ],
-   "watched": false,
-   "firmId": null,
-   "firmName": null,
-   "hot": null,
-   "sourceCount": 1
-  },
-  {
    "company": "JP Morgan Chase",
    "title": "Machine Learning Summer Associate Intern - NLP",
    "locations": [
@@ -49553,13 +50124,14 @@
    "key": "firefly aerospace::software engineering",
    "sources": [
     "vansh",
-    "simplify"
+    "simplify",
+    "speedy"
    ],
    "watched": false,
    "firmId": null,
    "firmName": null,
    "hot": null,
-   "sourceCount": 2
+   "sourceCount": 3
   },
   {
    "company": "Propio",
@@ -49871,6 +50443,27 @@
    "key": "tyler technologies::software developer",
    "sources": [
     "simplify"
+   ],
+   "watched": false,
+   "firmId": null,
+   "firmName": null,
+   "hot": null,
+   "sourceCount": 1
+  },
+  {
+   "company": "Salesforce",
+   "title": "Summer 2027 Intern - Software Engineer - Security/Government",
+   "locations": [
+    "California, USA"
+   ],
+   "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/external_career_site/job/California---San-Francisco/Summer-2027-Intern---Software-Engineer--Security-Government-_JR364911-1",
+   "active": true,
+   "posted": 1792445175152,
+   "season": "",
+   "source": "speedy",
+   "key": "salesforce::software engineer securitygovernment",
+   "sources": [
+    "speedy"
    ],
    "watched": false,
    "firmId": null,
@@ -50835,27 +51428,6 @@
    "sourceCount": 1
   },
   {
-   "company": "Microsoft",
-   "title": "Research Intern - Efficient AI Software Systems",
-   "locations": [
-    "Redmond, WA"
-   ],
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557041731",
-   "active": true,
-   "posted": 1792253746743,
-   "season": "",
-   "source": "speedy",
-   "key": "microsoft::research  efficient ai software systems",
-   "sources": [
-    "speedy"
-   ],
-   "watched": true,
-   "firmId": "microsoft",
-   "firmName": "Microsoft",
-   "hot": false,
-   "sourceCount": 1
-  },
-  {
    "company": "AeroVironment",
    "title": "Software Engineering Intern",
    "locations": [
@@ -50987,47 +51559,24 @@
    "sourceCount": 2
   },
   {
-   "company": "Amazon",
-   "title": "Software Development Engineer Intern, Machine Learning/Automated Reasoning",
+   "company": "Microsoft",
+   "title": "Research Intern - Efficient AI Software Systems",
    "locations": [
-    "Seattle, WA"
+    "Redmond, WA"
    ],
-   "url": "https://go.vansh.nyc/10y",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557041731",
    "active": true,
-   "posted": 1792167346743,
-   "season": "Summer",
-   "source": "vansh",
-   "key": "amazon::software development engineer  machine learningautomated reasoning",
-   "sources": [
-    "vansh",
-    "speedy",
-    "zshah"
-   ],
-   "watched": true,
-   "firmId": "amazon",
-   "firmName": "Amazon",
-   "hot": false,
-   "sourceCount": 3
-  },
-  {
-   "company": "Rivian",
-   "title": "Software Engineering Intern - Machine Learning Research - Perception - Spring 2027 Co-Op",
-   "locations": [
-    "Palo Alto, CA"
-   ],
-   "url": "https://us-careers-rivian.icims.com/jobs/33801/job",
-   "active": true,
-   "posted": 1792167346743,
+   "posted": 1792185975152,
    "season": "",
    "source": "speedy",
-   "key": "rivian::software engineering  machine learning research perception   coop",
+   "key": "microsoft::research  efficient ai software systems",
    "sources": [
     "speedy"
    ],
-   "watched": false,
-   "firmId": null,
-   "firmName": null,
-   "hot": null,
+   "watched": true,
+   "firmId": "microsoft",
+   "firmName": "Microsoft",
+   "hot": false,
    "sourceCount": 1
   },
   {
@@ -51414,6 +51963,50 @@
    "key": "lawrence livermore national laboratory llnl::cybersecurity graduate  cyber and critical infrastructure  institute",
    "sources": [
     "zshah"
+   ],
+   "watched": false,
+   "firmId": null,
+   "firmName": null,
+   "hot": null,
+   "sourceCount": 1
+  },
+  {
+   "company": "Amazon",
+   "title": "Software Development Engineer Intern, Machine Learning/Automated Reasoning",
+   "locations": [
+    "Seattle, WA"
+   ],
+   "url": "https://go.vansh.nyc/10y",
+   "active": true,
+   "posted": 1792099575152,
+   "season": "Summer",
+   "source": "vansh",
+   "key": "amazon::software development engineer  machine learningautomated reasoning",
+   "sources": [
+    "vansh",
+    "speedy",
+    "zshah"
+   ],
+   "watched": true,
+   "firmId": "amazon",
+   "firmName": "Amazon",
+   "hot": false,
+   "sourceCount": 3
+  },
+  {
+   "company": "Rivian",
+   "title": "Software Engineering Intern - Machine Learning Research - Perception - Spring 2027 Co-Op",
+   "locations": [
+    "Palo Alto, CA"
+   ],
+   "url": "https://us-careers-rivian.icims.com/jobs/33801/job",
+   "active": true,
+   "posted": 1792099575152,
+   "season": "",
+   "source": "speedy",
+   "key": "rivian::software engineering  machine learning research perception   coop",
+   "sources": [
+    "speedy"
    ],
    "watched": false,
    "firmId": null,
@@ -53691,27 +54284,6 @@
    "sourceCount": 1
   },
   {
-   "company": "Rivian",
-   "title": "Electrical & Software Systems - Summer 2027 Internships",
-   "locations": [
-    "Palo Alto, CA"
-   ],
-   "url": "https://us-careers-rivian.icims.com/jobs/34308/job",
-   "active": true,
-   "posted": 1791735346743,
-   "season": "",
-   "source": "speedy",
-   "key": "rivian::electrical software systems   s",
-   "sources": [
-    "speedy"
-   ],
-   "watched": false,
-   "firmId": null,
-   "firmName": null,
-   "hot": null,
-   "sourceCount": 1
-  },
-  {
    "company": "GlobalFoundries",
    "title": "Strategic Pricing & AI Analytics Intern (Summer 2027)",
    "locations": [
@@ -53734,58 +54306,16 @@
   },
   {
    "company": "Rivian",
-   "title": "Computer Vision Software - Summer 2027 Internships",
+   "title": "Electrical & Software Systems - Summer 2027 Internships",
    "locations": [
     "Palo Alto, CA"
    ],
-   "url": "https://us-careers-rivian.icims.com/jobs/34315/job",
+   "url": "https://us-careers-rivian.icims.com/jobs/34308/job",
    "active": true,
-   "posted": 1791648946743,
+   "posted": 1791667575152,
    "season": "",
    "source": "speedy",
-   "key": "rivian::computer vision software   s",
-   "sources": [
-    "speedy"
-   ],
-   "watched": false,
-   "firmId": null,
-   "firmName": null,
-   "hot": null,
-   "sourceCount": 1
-  },
-  {
-   "company": "Rivian",
-   "title": "Controls - Automation & Embedded Software - Summer 2027 Internships",
-   "locations": [
-    "Palo Alto, CA"
-   ],
-   "url": "https://us-careers-rivian.icims.com/jobs/34310/job",
-   "active": true,
-   "posted": 1791648946743,
-   "season": "",
-   "source": "speedy",
-   "key": "rivian::controls automation embedded software   s",
-   "sources": [
-    "speedy"
-   ],
-   "watched": false,
-   "firmId": null,
-   "firmName": null,
-   "hot": null,
-   "sourceCount": 1
-  },
-  {
-   "company": "Rivian",
-   "title": "Software Engineering - Summer 2027 Internships",
-   "locations": [
-    "Palo Alto, CA"
-   ],
-   "url": "https://us-careers-rivian.icims.com/jobs/34303/job",
-   "active": true,
-   "posted": 1791648946743,
-   "season": "",
-   "source": "speedy",
-   "key": "rivian::software engineering   s",
+   "key": "rivian::electrical software systems   s",
    "sources": [
     "speedy"
    ],
@@ -53922,6 +54452,69 @@
    "firmName": "Coinbase",
    "hot": false,
    "sourceCount": 2
+  },
+  {
+   "company": "Rivian",
+   "title": "Computer Vision Software - Summer 2027 Internships",
+   "locations": [
+    "Palo Alto, CA"
+   ],
+   "url": "https://us-careers-rivian.icims.com/jobs/34315/job",
+   "active": true,
+   "posted": 1791581175152,
+   "season": "",
+   "source": "speedy",
+   "key": "rivian::computer vision software   s",
+   "sources": [
+    "speedy"
+   ],
+   "watched": false,
+   "firmId": null,
+   "firmName": null,
+   "hot": null,
+   "sourceCount": 1
+  },
+  {
+   "company": "Rivian",
+   "title": "Controls - Automation & Embedded Software - Summer 2027 Internships",
+   "locations": [
+    "Palo Alto, CA"
+   ],
+   "url": "https://us-careers-rivian.icims.com/jobs/34310/job",
+   "active": true,
+   "posted": 1791581175152,
+   "season": "",
+   "source": "speedy",
+   "key": "rivian::controls automation embedded software   s",
+   "sources": [
+    "speedy"
+   ],
+   "watched": false,
+   "firmId": null,
+   "firmName": null,
+   "hot": null,
+   "sourceCount": 1
+  },
+  {
+   "company": "Rivian",
+   "title": "Software Engineering - Summer 2027 Internships",
+   "locations": [
+    "Palo Alto, CA"
+   ],
+   "url": "https://us-careers-rivian.icims.com/jobs/34303/job",
+   "active": true,
+   "posted": 1791581175152,
+   "season": "",
+   "source": "speedy",
+   "key": "rivian::software engineering   s",
+   "sources": [
+    "speedy"
+   ],
+   "watched": false,
+   "firmId": null,
+   "firmName": null,
+   "hot": null,
+   "sourceCount": 1
   },
   {
    "company": "Tenstorrent",
@@ -55545,28 +56138,6 @@
    "sourceCount": 1
   },
   {
-   "company": "Amazon",
-   "title": "Software Development Engineer - Embedded Systems Intern - Amazon Leo - Summer 2027 - USA",
-   "locations": [
-    "Redmond, WA"
-   ],
-   "url": "https://www.amazon.jobs/jobs/10571374/apply",
-   "active": true,
-   "posted": 1791331200000,
-   "season": "",
-   "source": "speedy",
-   "key": "amazon::software development engineer embedded systems  amazon leo   usa",
-   "sources": [
-    "speedy",
-    "zshah"
-   ],
-   "watched": true,
-   "firmId": "amazon",
-   "firmName": "Amazon",
-   "hot": false,
-   "sourceCount": 2
-  },
-  {
    "company": "Entrust",
    "title": "Firmware Engineering Co-op",
    "locations": [
@@ -55738,6 +56309,28 @@
    "firmName": null,
    "hot": null,
    "sourceCount": 1
+  },
+  {
+   "company": "Amazon",
+   "title": "Software Development Engineer - Embedded Systems Intern - Amazon Leo - Summer 2027 - USA",
+   "locations": [
+    "Redmond, WA"
+   ],
+   "url": "https://www.amazon.jobs/jobs/10571374/apply",
+   "active": true,
+   "posted": 1791321975152,
+   "season": "",
+   "source": "speedy",
+   "key": "amazon::software development engineer embedded systems  amazon leo   usa",
+   "sources": [
+    "speedy",
+    "zshah"
+   ],
+   "watched": true,
+   "firmId": "amazon",
+   "firmName": "Amazon",
+   "hot": false,
+   "sourceCount": 2
   },
   {
    "company": "Pure Storage",
@@ -57982,27 +58575,6 @@
    "sourceCount": 1
   },
   {
-   "company": "Stripe",
-   "title": "High School Internship - Software Engineering - Summer 2027",
-   "locations": [
-    "Seattle, WA"
-   ],
-   "url": "https://stripe.com/jobs/search?gh_jid=8241260",
-   "active": true,
-   "posted": 1790871346743,
-   "season": "",
-   "source": "speedy",
-   "key": "stripe::high school  software engineering",
-   "sources": [
-    "speedy"
-   ],
-   "watched": true,
-   "firmId": "stripe",
-   "firmName": "Stripe",
-   "hot": false,
-   "sourceCount": 1
-  },
-  {
    "company": "FM Global",
    "title": "Underwriting Systems & Analytics Intern",
    "locations": [
@@ -58668,6 +59240,27 @@
    "sourceCount": 2
   },
   {
+   "company": "Stripe",
+   "title": "High School Internship - Software Engineering - Summer 2027",
+   "locations": [
+    "Seattle, WA"
+   ],
+   "url": "https://stripe.com/jobs/search?gh_jid=8241260",
+   "active": true,
+   "posted": 1790803575152,
+   "season": "",
+   "source": "speedy",
+   "key": "stripe::high school  software engineering",
+   "sources": [
+    "speedy"
+   ],
+   "watched": true,
+   "firmId": "stripe",
+   "firmName": "Stripe",
+   "hot": false,
+   "sourceCount": 1
+  },
+  {
    "company": "CarGurus",
    "title": "Software Engineer Intern - Full Stack",
    "locations": [
@@ -58774,28 +59367,6 @@
    "firmName": null,
    "hot": null,
    "sourceCount": 1
-  },
-  {
-   "company": "Amazon",
-   "title": "Software Development Engineer Intern - Embedded Systems - Summer 2027 - USA",
-   "locations": [
-    "Seattle, WA"
-   ],
-   "url": "https://www.amazon.jobs/jobs/10567914/apply",
-   "active": true,
-   "posted": 1790784946743,
-   "season": "",
-   "source": "speedy",
-   "key": "amazon::software development engineer  embedded systems   usa",
-   "sources": [
-    "speedy",
-    "zshah"
-   ],
-   "watched": true,
-   "firmId": "amazon",
-   "firmName": "Amazon",
-   "hot": false,
-   "sourceCount": 2
   },
   {
    "company": "SAS",
@@ -59297,6 +59868,28 @@
    "firmName": null,
    "hot": null,
    "sourceCount": 1
+  },
+  {
+   "company": "Amazon",
+   "title": "Software Development Engineer Intern - Embedded Systems - Summer 2027 - USA",
+   "locations": [
+    "Seattle, WA"
+   ],
+   "url": "https://www.amazon.jobs/jobs/10567914/apply",
+   "active": true,
+   "posted": 1790717175152,
+   "season": "",
+   "source": "speedy",
+   "key": "amazon::software development engineer  embedded systems   usa",
+   "sources": [
+    "speedy",
+    "zshah"
+   ],
+   "watched": true,
+   "firmId": "amazon",
+   "firmName": "Amazon",
+   "hot": false,
+   "sourceCount": 2
   },
   {
    "company": "Plot Technologies",
@@ -60302,7 +60895,7 @@
    ],
    "url": "https://www.metacareers.com/jobs/945520495299801",
    "active": true,
-   "posted": 1790525746743,
+   "posted": 1790457975152,
    "season": "Winter 2026, Fall 2026",
    "source": "simplify",
    "key": "meta::software engineer  systems and infrastructure phd",
@@ -60324,7 +60917,7 @@
    ],
    "url": "https://jobs.ashbyhq.com/rivianvw.tech/f421a524-72da-4dd6-a549-bbee9e98622e",
    "active": true,
-   "posted": 1790525746743,
+   "posted": 1790457975152,
    "season": "",
    "source": "speedy",
    "key": "rivian::embedded systems software engineering  at uiuc research park january august",
@@ -61854,48 +62447,6 @@
    "sourceCount": 3
   },
   {
-   "company": "Rivian",
-   "title": "Software Engineering Intern - Product Lifecycle Management - Spring 2027 Co-Op",
-   "locations": [
-    "Palo Alto, CA"
-   ],
-   "url": "https://us-careers-rivian.icims.com/jobs/33746/job",
-   "active": true,
-   "posted": 1790180146743,
-   "season": "",
-   "source": "speedy",
-   "key": "rivian::software engineering  product lifecycle management   coop",
-   "sources": [
-    "speedy"
-   ],
-   "watched": false,
-   "firmId": null,
-   "firmName": null,
-   "hot": null,
-   "sourceCount": 1
-  },
-  {
-   "company": "Rivian",
-   "title": "Software Engineering Intern - Enterprise Applications - Spring 2027 Co-Op",
-   "locations": [
-    "Plymouth, MI"
-   ],
-   "url": "https://us-careers-rivian.icims.com/jobs/33804/job",
-   "active": true,
-   "posted": 1790180146743,
-   "season": "",
-   "source": "speedy",
-   "key": "rivian::software engineering  enterprise applications   coop",
-   "sources": [
-    "speedy"
-   ],
-   "watched": false,
-   "firmId": null,
-   "firmName": null,
-   "hot": null,
-   "sourceCount": 1
-  },
-  {
    "company": "AQR Capital Management",
    "title": "Machine Learning Research Associate Intern",
    "locations": [
@@ -62194,6 +62745,48 @@
    "firmName": null,
    "hot": null,
    "sourceCount": 3
+  },
+  {
+   "company": "Rivian",
+   "title": "Software Engineering Intern - Product Lifecycle Management - Spring 2027 Co-Op",
+   "locations": [
+    "Palo Alto, CA"
+   ],
+   "url": "https://us-careers-rivian.icims.com/jobs/33746/job",
+   "active": true,
+   "posted": 1790112375152,
+   "season": "",
+   "source": "speedy",
+   "key": "rivian::software engineering  product lifecycle management   coop",
+   "sources": [
+    "speedy"
+   ],
+   "watched": false,
+   "firmId": null,
+   "firmName": null,
+   "hot": null,
+   "sourceCount": 1
+  },
+  {
+   "company": "Rivian",
+   "title": "Software Engineering Intern - Enterprise Applications - Spring 2027 Co-Op",
+   "locations": [
+    "Plymouth, MI"
+   ],
+   "url": "https://us-careers-rivian.icims.com/jobs/33804/job",
+   "active": true,
+   "posted": 1790112375152,
+   "season": "",
+   "source": "speedy",
+   "key": "rivian::software engineering  enterprise applications   coop",
+   "sources": [
+    "speedy"
+   ],
+   "watched": false,
+   "firmId": null,
+   "firmName": null,
+   "hot": null,
+   "sourceCount": 1
   },
   {
    "company": "Udig",
@@ -66684,27 +67277,6 @@
    "sourceCount": 1
   },
   {
-   "company": "Meta",
-   "title": "Software Engineer Intern - Machine Learning - PhD",
-   "locations": [
-    "Sunnyvale, CA"
-   ],
-   "url": "https://www.metacareers.com/jobs/2180490782513668",
-   "active": true,
-   "posted": 1789229746743,
-   "season": "",
-   "source": "speedy",
-   "key": "meta::software engineer  machine learning phd",
-   "sources": [
-    "speedy"
-   ],
-   "watched": true,
-   "firmId": "meta",
-   "firmName": "Meta",
-   "hot": false,
-   "sourceCount": 1
-  },
-  {
    "company": "SESCO",
    "title": "Quantitative Research and Trading Intern",
    "locations": [
@@ -67024,6 +67596,27 @@
    "firmId": null,
    "firmName": null,
    "hot": null,
+   "sourceCount": 1
+  },
+  {
+   "company": "Meta",
+   "title": "Software Engineer Intern - Machine Learning - PhD",
+   "locations": [
+    "Sunnyvale, CA"
+   ],
+   "url": "https://www.metacareers.com/jobs/2180490782513668",
+   "active": true,
+   "posted": 1789161975152,
+   "season": "",
+   "source": "speedy",
+   "key": "meta::software engineer  machine learning phd",
+   "sources": [
+    "speedy"
+   ],
+   "watched": true,
+   "firmId": "meta",
+   "firmName": "Meta",
+   "hot": false,
    "sourceCount": 1
   },
   {
@@ -67889,49 +68482,6 @@
    "sourceCount": 2
   },
   {
-   "company": "Amazon",
-   "title": "Software Development Engineer Intern - Summer 2027 - USA",
-   "locations": [
-    "Seattle, WA"
-   ],
-   "url": "https://www.amazon.jobs/jobs/10552937/apply",
-   "active": true,
-   "posted": 1789056946743,
-   "season": "",
-   "source": "speedy",
-   "key": "amazon::software development engineer    usa",
-   "sources": [
-    "speedy",
-    "zshah"
-   ],
-   "watched": true,
-   "firmId": "amazon",
-   "firmName": "Amazon",
-   "hot": false,
-   "sourceCount": 2
-  },
-  {
-   "company": "Meta",
-   "title": "Software Engineering Intern",
-   "locations": [
-    "Bellevue, WA"
-   ],
-   "url": "https://www.metacareers.com/jobs/1952991802037374",
-   "active": true,
-   "posted": 1789056946743,
-   "season": "",
-   "source": "speedy",
-   "key": "meta::software engineering",
-   "sources": [
-    "speedy"
-   ],
-   "watched": true,
-   "firmId": "meta",
-   "firmName": "Meta",
-   "hot": false,
-   "sourceCount": 1
-  },
-  {
    "company": "L3Harris Technologies",
    "title": "Software Engineer Intern - Software Engineering",
    "locations": [
@@ -68152,6 +68702,28 @@
    "firmName": null,
    "hot": null,
    "sourceCount": 1
+  },
+  {
+   "company": "Hearst",
+   "title": "Software Engineering Intern",
+   "locations": [
+    "Carmel, IN"
+   ],
+   "url": "https://job-boards.greenhouse.io/hearst/jobs/4466334009",
+   "active": true,
+   "posted": 1788998400000,
+   "season": "",
+   "source": "speedy",
+   "key": "hearst::software engineering",
+   "sources": [
+    "speedy",
+    "zshah"
+   ],
+   "watched": false,
+   "firmId": null,
+   "firmName": null,
+   "hot": null,
+   "sourceCount": 2
   },
   {
    "company": "Brevan Howard",
@@ -68663,6 +69235,49 @@
    "firmId": null,
    "firmName": null,
    "hot": null,
+   "sourceCount": 1
+  },
+  {
+   "company": "Amazon",
+   "title": "Software Development Engineer Intern - Summer 2027 - USA",
+   "locations": [
+    "Seattle, WA"
+   ],
+   "url": "https://www.amazon.jobs/jobs/10552937/apply",
+   "active": true,
+   "posted": 1788989175152,
+   "season": "",
+   "source": "speedy",
+   "key": "amazon::software development engineer    usa",
+   "sources": [
+    "speedy",
+    "zshah"
+   ],
+   "watched": true,
+   "firmId": "amazon",
+   "firmName": "Amazon",
+   "hot": false,
+   "sourceCount": 2
+  },
+  {
+   "company": "Meta",
+   "title": "Software Engineering Intern",
+   "locations": [
+    "Bellevue, WA"
+   ],
+   "url": "https://www.metacareers.com/jobs/1952991802037374",
+   "active": true,
+   "posted": 1788989175152,
+   "season": "",
+   "source": "speedy",
+   "key": "meta::software engineering",
+   "sources": [
+    "speedy"
+   ],
+   "watched": true,
+   "firmId": "meta",
+   "firmName": "Meta",
+   "hot": false,
    "sourceCount": 1
   },
   {
@@ -69383,13 +69998,14 @@
    "sources": [
     "vansh",
     "simplify",
+    "speedy",
     "zshah"
    ],
    "watched": false,
    "firmId": null,
    "firmName": null,
    "hot": null,
-   "sourceCount": 3
+   "sourceCount": 4
   },
   {
    "company": "Vertiv",
@@ -71829,29 +72445,6 @@
    "sourceCount": 2
   },
   {
-   "company": "Stripe",
-   "title": "Software Engineer Intern",
-   "locations": [
-    "Seattle, WA",
-    "SF"
-   ],
-   "url": "https://stripe.com/jobs/search?gh_jid=8241260",
-   "active": true,
-   "posted": 1788365746743,
-   "season": "Summer 2027",
-   "source": "simplify",
-   "key": "stripe::software engineer",
-   "sources": [
-    "simplify",
-    "speedy"
-   ],
-   "watched": true,
-   "firmId": "stripe",
-   "firmName": "Stripe",
-   "hot": false,
-   "sourceCount": 2
-  },
-  {
    "company": "Universal Health Services",
    "title": "Software Engineer Intern, Data Analytics",
    "locations": [
@@ -72368,6 +72961,29 @@
    "firmName": "Microsoft",
    "hot": false,
    "sourceCount": 1
+  },
+  {
+   "company": "Stripe",
+   "title": "Software Engineer Intern",
+   "locations": [
+    "Seattle, WA",
+    "SF"
+   ],
+   "url": "https://stripe.com/jobs/search?gh_jid=8241260",
+   "active": true,
+   "posted": 1788297975152,
+   "season": "Summer 2027",
+   "source": "simplify",
+   "key": "stripe::software engineer",
+   "sources": [
+    "simplify",
+    "speedy"
+   ],
+   "watched": true,
+   "firmId": "stripe",
+   "firmName": "Stripe",
+   "hot": false,
+   "sourceCount": 2
   },
   {
    "company": "Eulerity",
@@ -74309,27 +74925,6 @@
    "sourceCount": 1
   },
   {
-   "company": "Amazon",
-   "title": "Cloud Hardware Development Engineer Intern - Annapurna Labs - 2027",
-   "locations": [
-    "Austin, TX"
-   ],
-   "url": "https://www.amazon.jobs/jobs/10517649/apply",
-   "active": true,
-   "posted": 1788020146743,
-   "season": "",
-   "source": "speedy",
-   "key": "amazon::cloud hardware development engineer  annapurna labs",
-   "sources": [
-    "speedy"
-   ],
-   "watched": true,
-   "firmId": "amazon",
-   "firmName": "Amazon",
-   "hot": false,
-   "sourceCount": 1
-  },
-  {
    "company": "Intuit",
    "title": "Software Engineer Intern - Full Stack",
    "locations": [
@@ -74415,6 +75010,27 @@
    "firmId": null,
    "firmName": null,
    "hot": null,
+   "sourceCount": 1
+  },
+  {
+   "company": "Amazon",
+   "title": "Cloud Hardware Development Engineer Intern - Annapurna Labs - 2027",
+   "locations": [
+    "Austin, TX"
+   ],
+   "url": "https://www.amazon.jobs/jobs/10517649/apply",
+   "active": true,
+   "posted": 1787952375152,
+   "season": "",
+   "source": "speedy",
+   "key": "amazon::cloud hardware development engineer  annapurna labs",
+   "sources": [
+    "speedy"
+   ],
+   "watched": true,
+   "firmId": "amazon",
+   "firmName": "Amazon",
+   "hot": false,
    "sourceCount": 1
   },
   {
@@ -75174,14 +75790,13 @@
    "source": "simplify",
    "key": "kognitos::software engineer  ainative",
    "sources": [
-    "simplify",
-    "speedy"
+    "simplify"
    ],
    "watched": false,
    "firmId": null,
    "firmName": null,
    "hot": null,
-   "sourceCount": 2
+   "sourceCount": 1
   },
   {
    "company": "Amazon",
@@ -75976,111 +76591,6 @@
    "key": "verkada::security software engineer",
    "sources": [
     "simplify"
-   ],
-   "watched": false,
-   "firmId": null,
-   "firmName": null,
-   "hot": null,
-   "sourceCount": 1
-  },
-  {
-   "company": "Verkada",
-   "title": "Mobile Software Engineering Intern 2027",
-   "locations": [
-    "San Mateo, CA United States"
-   ],
-   "url": "https://job-boards.greenhouse.io/verkada/jobs/5219131007",
-   "active": true,
-   "posted": 1787681537000,
-   "season": "Summer 2027",
-   "source": "zshah",
-   "key": "verkada::mobile software engineering",
-   "sources": [
-    "zshah"
-   ],
-   "watched": false,
-   "firmId": null,
-   "firmName": null,
-   "hot": null,
-   "sourceCount": 1
-  },
-  {
-   "company": "Verkada",
-   "title": "Security Software Engineering Intern 2027",
-   "locations": [
-    "San Mateo, CA United States"
-   ],
-   "url": "https://job-boards.greenhouse.io/verkada/jobs/5213881007",
-   "active": true,
-   "posted": 1787681528000,
-   "season": "Summer 2027",
-   "source": "zshah",
-   "key": "verkada::security software engineering",
-   "sources": [
-    "zshah"
-   ],
-   "watched": false,
-   "firmId": null,
-   "firmName": null,
-   "hot": null,
-   "sourceCount": 1
-  },
-  {
-   "company": "Verkada",
-   "title": "Frontend Software Engineering Intern 2027",
-   "locations": [
-    "San Mateo, CA United States"
-   ],
-   "url": "https://job-boards.greenhouse.io/verkada/jobs/5210942007",
-   "active": true,
-   "posted": 1787681525000,
-   "season": "Summer 2027",
-   "source": "zshah",
-   "key": "verkada::frontend software engineering",
-   "sources": [
-    "zshah"
-   ],
-   "watched": false,
-   "firmId": null,
-   "firmName": null,
-   "hot": null,
-   "sourceCount": 1
-  },
-  {
-   "company": "Verkada",
-   "title": "Embedded Software Engineering Intern 2027",
-   "locations": [
-    "San Mateo, CA United States"
-   ],
-   "url": "https://job-boards.greenhouse.io/verkada/jobs/5211595007",
-   "active": true,
-   "posted": 1787681521000,
-   "season": "Summer 2027",
-   "source": "zshah",
-   "key": "verkada::embedded software engineering",
-   "sources": [
-    "zshah"
-   ],
-   "watched": false,
-   "firmId": null,
-   "firmName": null,
-   "hot": null,
-   "sourceCount": 1
-  },
-  {
-   "company": "Verkada",
-   "title": "Backend Software Engineering Intern 2027",
-   "locations": [
-    "San Mateo, CA United States"
-   ],
-   "url": "https://job-boards.greenhouse.io/verkada/jobs/5210813007",
-   "active": true,
-   "posted": 1787681517000,
-   "season": "Summer 2027",
-   "source": "zshah",
-   "key": "verkada::backend software engineering",
-   "sources": [
-    "zshah"
    ],
    "watched": false,
    "firmId": null,
@@ -77598,27 +78108,6 @@
    "season": "Summer 2027",
    "source": "simplify",
    "key": "tiktok::machine learning mlops  global site reliability engineering",
-   "sources": [
-    "simplify"
-   ],
-   "watched": false,
-   "firmId": null,
-   "firmName": null,
-   "hot": null,
-   "sourceCount": 1
-  },
-  {
-   "company": "Interactive Brokers",
-   "title": "Software Developer Intern",
-   "locations": [
-    "Greenwich, CT"
-   ],
-   "url": "https://jobs.dayforcehcm.com/en-US/ibgllc/CANDIDATEPORTAL/jobs/2135",
-   "active": true,
-   "posted": 1787133600000,
-   "season": "Summer 2027",
-   "source": "simplify",
-   "key": "interactive brokers::software developer",
    "sources": [
     "simplify"
    ],
@@ -89580,6 +90069,27 @@
    "sourceCount": 1
   },
   {
+   "company": "Ventrilo.ai",
+   "title": "Software Engineer Intern",
+   "locations": [
+    "Palo Alto, CA"
+   ],
+   "url": "",
+   "active": true,
+   "posted": null,
+   "season": "",
+   "source": "speedy",
+   "key": "ventriloai::software engineer",
+   "sources": [
+    "speedy"
+   ],
+   "watched": false,
+   "firmId": null,
+   "firmName": null,
+   "hot": null,
+   "sourceCount": 1
+  },
+  {
    "company": "Anyware Robotics",
    "title": "Robotics Infrastructure Software Intern",
    "locations": [
@@ -89591,6 +90101,27 @@
    "season": "",
    "source": "speedy",
    "key": "anyware robotics::robotics infrastructure software",
+   "sources": [
+    "speedy"
+   ],
+   "watched": false,
+   "firmId": null,
+   "firmName": null,
+   "hot": null,
+   "sourceCount": 1
+  },
+  {
+   "company": "GDIT",
+   "title": "Summer 2027 Cloud Services Internship",
+   "locations": [
+    "Chantilly, VA"
+   ],
+   "url": "",
+   "active": true,
+   "posted": null,
+   "season": "",
+   "source": "speedy",
+   "key": "gdit::cloud services",
    "sources": [
     "speedy"
    ],
@@ -89619,6 +90150,27 @@
    "firmId": null,
    "firmName": null,
    "hot": null,
+   "sourceCount": 1
+  },
+  {
+   "company": "Lockheed Martin",
+   "title": "Software Engineering Intern",
+   "locations": [
+    "Orlando, FL"
+   ],
+   "url": "",
+   "active": true,
+   "posted": null,
+   "season": "",
+   "source": "speedy",
+   "key": "lockheed martin::software engineering",
+   "sources": [
+    "speedy"
+   ],
+   "watched": true,
+   "firmId": "lockheed",
+   "firmName": "Lockheed Martin",
+   "hot": false,
    "sourceCount": 1
   },
   {
@@ -89832,6 +90384,27 @@
    "sourceCount": 1
   },
   {
+   "company": "Twenty-Six Defense",
+   "title": "Intern - Software Engineering",
+   "locations": [
+    "Roanoke, VA"
+   ],
+   "url": "",
+   "active": true,
+   "posted": null,
+   "season": "",
+   "source": "speedy",
+   "key": "twentysix defense::software engineering",
+   "sources": [
+    "speedy"
+   ],
+   "watched": false,
+   "firmId": null,
+   "firmName": null,
+   "hot": null,
+   "sourceCount": 1
+  },
+  {
    "company": "SetPoint Medical",
    "title": "Software/Firmware Engineering Internship/Co-Op",
    "locations": [
@@ -89896,7 +90469,7 @@
   },
   {
    "company": "Boston Dynamics",
-   "title": "Software Intern - Controls — Logistics Robotics - Stretch Team",
+   "title": "Software Intern - AI/ML — Logistics Robotics - Atlas Team",
    "locations": [
     "Post, TX"
    ],
@@ -89905,7 +90478,7 @@
    "posted": null,
    "season": "",
    "source": "speedy",
-   "key": "boston dynamics::software  controls logistics robotics stretch team",
+   "key": "boston dynamics::software  aiml logistics robotics atlas team",
    "sources": [
     "speedy"
    ],
@@ -89938,7 +90511,7 @@
   },
   {
    "company": "Boston Dynamics",
-   "title": "Software Intern - General Software - Logistics Robotics - Stretch Team",
+   "title": "Software Intern - Controls — Logistics Robotics - Stretch Team",
    "locations": [
     "Post, TX"
    ],
@@ -89947,7 +90520,7 @@
    "posted": null,
    "season": "",
    "source": "speedy",
-   "key": "boston dynamics::software  general software logistics robotics stretch team",
+   "key": "boston dynamics::software  controls logistics robotics stretch team",
    "sources": [
     "speedy"
    ],
@@ -89959,7 +90532,7 @@
   },
   {
    "company": "Boston Dynamics",
-   "title": "Software Intern - AI/ML — Logistics Robotics - Atlas Team",
+   "title": "Software Intern - General Software - Logistics Robotics - Stretch Team",
    "locations": [
     "Post, TX"
    ],
@@ -89968,7 +90541,7 @@
    "posted": null,
    "season": "",
    "source": "speedy",
-   "key": "boston dynamics::software  aiml logistics robotics atlas team",
+   "key": "boston dynamics::software  general software logistics robotics stretch team",
    "sources": [
     "speedy"
    ],
@@ -90043,27 +90616,6 @@
   },
   {
    "company": "FightCamp",
-   "title": "Developer Productivity Intern - Summer 2027",
-   "locations": [
-    "San Jose, CA"
-   ],
-   "url": "",
-   "active": true,
-   "posted": null,
-   "season": "",
-   "source": "speedy",
-   "key": "fightcamp::developer productivity",
-   "sources": [
-    "speedy"
-   ],
-   "watched": false,
-   "firmId": null,
-   "firmName": null,
-   "hot": null,
-   "sourceCount": 1
-  },
-  {
-   "company": "FightCamp",
    "title": "Embedded Software Engineering Intern - Summer 2027",
    "locations": [
     "San Jose, CA"
@@ -90084,24 +90636,24 @@
    "sourceCount": 1
   },
   {
-   "company": "Lockheed Martin",
-   "title": "Software Engineer - Cyber - Intern",
+   "company": "FightCamp",
+   "title": "Developer Productivity Intern - Summer 2027",
    "locations": [
-    "Hanover, MD"
+    "San Jose, CA"
    ],
    "url": "",
    "active": true,
    "posted": null,
    "season": "",
    "source": "speedy",
-   "key": "lockheed martin::software engineer cyber",
+   "key": "fightcamp::developer productivity",
    "sources": [
     "speedy"
    ],
-   "watched": true,
-   "firmId": "lockheed",
-   "firmName": "Lockheed Martin",
-   "hot": false,
+   "watched": false,
+   "firmId": null,
+   "firmName": null,
+   "hot": null,
    "sourceCount": 1
   },
   {
@@ -90190,6 +90742,27 @@
   },
   {
    "company": "Collaborative Robotics",
+   "title": "SWE Intern - Platform",
+   "locations": [
+    "Santa Clara, CA"
+   ],
+   "url": "",
+   "active": true,
+   "posted": null,
+   "season": "",
+   "source": "speedy",
+   "key": "collaborative robotics::swe  platform",
+   "sources": [
+    "speedy"
+   ],
+   "watched": false,
+   "firmId": null,
+   "firmName": null,
+   "hot": null,
+   "sourceCount": 1
+  },
+  {
+   "company": "Collaborative Robotics",
    "title": "SWE Intern - Autonomy - Rising Freshmen - Sophomores & Juniors",
    "locations": [
     "Santa Clara, CA"
@@ -90221,27 +90794,6 @@
    "season": "",
    "source": "speedy",
    "key": "collaborative robotics::swe  agentic robotics graduate level",
-   "sources": [
-    "speedy"
-   ],
-   "watched": false,
-   "firmId": null,
-   "firmName": null,
-   "hot": null,
-   "sourceCount": 1
-  },
-  {
-   "company": "Collaborative Robotics",
-   "title": "SWE Intern - Platform",
-   "locations": [
-    "Santa Clara, CA"
-   ],
-   "url": "",
-   "active": true,
-   "posted": null,
-   "season": "",
-   "source": "speedy",
-   "key": "collaborative robotics::swe  platform",
    "sources": [
     "speedy"
    ],
@@ -90378,6 +90930,27 @@
    "sourceCount": 1
   },
   {
+   "company": "apexanalytix",
+   "title": "Application Developer Internship",
+   "locations": [
+    "Greensboro, NC"
+   ],
+   "url": "",
+   "active": true,
+   "posted": null,
+   "season": "",
+   "source": "speedy",
+   "key": "apexanalytix::application developer",
+   "sources": [
+    "speedy"
+   ],
+   "watched": false,
+   "firmId": null,
+   "firmName": null,
+   "hot": null,
+   "sourceCount": 1
+  },
+  {
    "company": "ASML",
    "title": "Internship-EUV Software Engineer",
    "locations": [
@@ -90420,6 +90993,27 @@
    "sourceCount": 1
   },
   {
+   "company": "Cypherpunk Technologies",
+   "title": "Software Engineering Intern",
+   "locations": [
+    "New York City, NY"
+   ],
+   "url": "",
+   "active": true,
+   "posted": null,
+   "season": "",
+   "source": "speedy",
+   "key": "cypherpunk technologies::software engineering",
+   "sources": [
+    "speedy"
+   ],
+   "watched": false,
+   "firmId": null,
+   "firmName": null,
+   "hot": null,
+   "sourceCount": 1
+  },
+  {
    "company": "GDIT",
    "title": "Summer 2027 Cloud Developer Intern",
    "locations": [
@@ -90452,27 +91046,6 @@
    "season": "",
    "source": "speedy",
    "key": "general dynamics mission systems::software test engineering",
-   "sources": [
-    "speedy"
-   ],
-   "watched": false,
-   "firmId": null,
-   "firmName": null,
-   "hot": null,
-   "sourceCount": 1
-  },
-  {
-   "company": "General Dynamics Mission Systems",
-   "title": "Network Developer Intern",
-   "locations": [
-    "Scottsdale, AZ"
-   ],
-   "url": "",
-   "active": true,
-   "posted": null,
-   "season": "",
-   "source": "speedy",
-   "key": "general dynamics mission systems::network developer",
    "sources": [
     "speedy"
    ],
@@ -90651,27 +91224,6 @@
    "sourceCount": 1
   },
   {
-   "company": "Hitachi",
-   "title": "Software Tooling Intern - AI & Developer Productivity",
-   "locations": [
-    "Santa Clara, CA"
-   ],
-   "url": "",
-   "active": true,
-   "posted": null,
-   "season": "",
-   "source": "speedy",
-   "key": "hitachi::software tooling  ai developer productivity",
-   "sources": [
-    "speedy"
-   ],
-   "watched": false,
-   "firmId": null,
-   "firmName": null,
-   "hot": null,
-   "sourceCount": 1
-  },
-  {
    "company": "London Computer Systems",
    "title": "Software Developer Co-op/Intern",
    "locations": [
@@ -90725,27 +91277,6 @@
    "season": "",
    "source": "speedy",
    "key": "nebo agency::full stack engineering",
-   "sources": [
-    "speedy"
-   ],
-   "watched": false,
-   "firmId": null,
-   "firmName": null,
-   "hot": null,
-   "sourceCount": 1
-  },
-  {
-   "company": "Aerospace",
-   "title": "2027 Cloud Solutions Engineer / Site Reliability Grad Intern",
-   "locations": [
-    "El Segundo, CA"
-   ],
-   "url": "",
-   "active": true,
-   "posted": null,
-   "season": "",
-   "source": "speedy",
-   "key": "aerospace::cloud solutions engineer site reliability grad",
    "sources": [
     "speedy"
    ],
@@ -90987,27 +91518,6 @@
    "sourceCount": 1
   },
   {
-   "company": "WoodmenLife",
-   "title": "2027 Summer Software Engineer Intern",
-   "locations": [
-    "Omaha, NE"
-   ],
-   "url": "",
-   "active": true,
-   "posted": null,
-   "season": "",
-   "source": "speedy",
-   "key": "woodmenlife::software engineer",
-   "sources": [
-    "speedy"
-   ],
-   "watched": false,
-   "firmId": null,
-   "firmName": null,
-   "hot": null,
-   "sourceCount": 1
-  },
-  {
    "company": "First Premier Bank",
    "title": "PREMIER Software Development Internship",
    "locations": [
@@ -91071,27 +91581,6 @@
    "sourceCount": 1
   },
   {
-   "company": "Lockheed Martin",
-   "title": "Software Engineering Intern",
-   "locations": [
-    "Archbald, PA"
-   ],
-   "url": "",
-   "active": true,
-   "posted": null,
-   "season": "",
-   "source": "speedy",
-   "key": "lockheed martin::software engineering",
-   "sources": [
-    "speedy"
-   ],
-   "watched": true,
-   "firmId": "lockheed",
-   "firmName": "Lockheed Martin",
-   "hot": false,
-   "sourceCount": 1
-  },
-  {
    "company": "Arkansas Blue Cross",
    "title": "Federal Employee Program Developer Intern",
    "locations": [
@@ -91131,48 +91620,6 @@
    "firmId": null,
    "firmName": null,
    "hot": null,
-   "sourceCount": 1
-  },
-  {
-   "company": "Lockheed Martin",
-   "title": "Software Engineer - Cyber/Information Systems - Intern",
-   "locations": [
-    "Huntsville, AL"
-   ],
-   "url": "",
-   "active": true,
-   "posted": null,
-   "season": "",
-   "source": "speedy",
-   "key": "lockheed martin::software engineer cyberinformation systems",
-   "sources": [
-    "speedy"
-   ],
-   "watched": true,
-   "firmId": "lockheed",
-   "firmName": "Lockheed Martin",
-   "hot": false,
-   "sourceCount": 1
-  },
-  {
-   "company": "Lockheed Martin",
-   "title": "Software Engineer - OOP - Intern",
-   "locations": [
-    "Huntsville, AL"
-   ],
-   "url": "",
-   "active": true,
-   "posted": null,
-   "season": "",
-   "source": "speedy",
-   "key": "lockheed martin::software engineer oop",
-   "sources": [
-    "speedy"
-   ],
-   "watched": true,
-   "firmId": "lockheed",
-   "firmName": "Lockheed Martin",
-   "hot": false,
    "sourceCount": 1
   },
   {
@@ -91261,27 +91708,6 @@
   },
   {
    "company": "Apex Technology",
-   "title": "Software Engineer - Test Automation Internship - Summer 2027",
-   "locations": [
-    "Los Angeles, CA"
-   ],
-   "url": "",
-   "active": true,
-   "posted": null,
-   "season": "",
-   "source": "speedy",
-   "key": "apex technology::software engineer test automation",
-   "sources": [
-    "speedy"
-   ],
-   "watched": false,
-   "firmId": null,
-   "firmName": null,
-   "hot": null,
-   "sourceCount": 1
-  },
-  {
-   "company": "Apex Technology",
    "title": "Flight Software Engineering Internship - Summer 2027",
    "locations": [
     "Los Angeles, CA"
@@ -91344,6 +91770,27 @@
    "sourceCount": 1
   },
   {
+   "company": "Apex Technology",
+   "title": "Software Engineer - Test Automation Internship - Summer 2027",
+   "locations": [
+    "Los Angeles, CA"
+   ],
+   "url": "",
+   "active": true,
+   "posted": null,
+   "season": "",
+   "source": "speedy",
+   "key": "apex technology::software engineer test automation",
+   "sources": [
+    "speedy"
+   ],
+   "watched": false,
+   "firmId": null,
+   "firmName": null,
+   "hot": null,
+   "sourceCount": 1
+  },
+  {
    "company": "SambaNova Systems",
    "title": "Cloud Platform Engineer Intern - San Jose",
    "locations": [
@@ -91376,27 +91823,6 @@
    "season": "",
    "source": "speedy",
    "key": "waters::it  software development platform engineer",
-   "sources": [
-    "speedy"
-   ],
-   "watched": false,
-   "firmId": null,
-   "firmName": null,
-   "hot": null,
-   "sourceCount": 1
-  },
-  {
-   "company": "GDIT",
-   "title": "GDIT Summer Internship Program - Summer 2027 AI/ML Software Development and Engineering Internship",
-   "locations": [
-    "Bossier City, LA"
-   ],
-   "url": "",
-   "active": true,
-   "posted": null,
-   "season": "",
-   "source": "speedy",
-   "key": "gdit::gdit   program   aiml software development and engineering",
    "sources": [
     "speedy"
    ],
@@ -91502,6 +91928,27 @@
    "season": "",
    "source": "speedy",
    "key": "lifeway::software engineer full stack backend",
+   "sources": [
+    "speedy"
+   ],
+   "watched": false,
+   "firmId": null,
+   "firmName": null,
+   "hot": null,
+   "sourceCount": 1
+  },
+  {
+   "company": "National Renewable Energy Laboratory",
+   "title": "Undergraduate/Graduate Intern - Quantum Embedding for Strongly Correlated Materials",
+   "locations": [
+    "Remote - Golden, CO"
+   ],
+   "url": "",
+   "active": true,
+   "posted": null,
+   "season": "",
+   "source": "speedy",
+   "key": "national renewable energy laboratory::undergraduategraduate  quantum embedding for strongly correlated materials",
    "sources": [
     "speedy"
    ],
@@ -91670,6 +92117,27 @@
    "season": "",
    "source": "speedy",
    "key": "aerospace::software tools and assurance grad",
+   "sources": [
+    "speedy"
+   ],
+   "watched": false,
+   "firmId": null,
+   "firmName": null,
+   "hot": null,
+   "sourceCount": 1
+  },
+  {
+   "company": "apexanalytix",
+   "title": "Product Management - DevOps Intern - Summer 2027",
+   "locations": [
+    "Greensboro, NC"
+   ],
+   "url": "",
+   "active": true,
+   "posted": null,
+   "season": "",
+   "source": "speedy",
+   "key": "apexanalytix::product management devops",
    "sources": [
     "speedy"
    ],
@@ -92037,38 +92505,17 @@
    "sourceCount": 1
   },
   {
-   "company": "Fresenius Medical Care North America",
-   "title": "Embedded Software Co-Op",
+   "company": "Plus3 IT Systems",
+   "title": "Cloud Engineer Intern",
    "locations": [
-    "Lawrence, MA"
+    "Reston, VA"
    ],
    "url": "",
    "active": true,
    "posted": null,
    "season": "",
    "source": "speedy",
-   "key": "fresenius medical care north america::embedded software coop",
-   "sources": [
-    "speedy"
-   ],
-   "watched": false,
-   "firmId": null,
-   "firmName": null,
-   "hot": null,
-   "sourceCount": 1
-  },
-  {
-   "company": "Fresenius Medical Care North America",
-   "title": "Software Engineering Co-op",
-   "locations": [
-    "Lawrence, MA"
-   ],
-   "url": "",
-   "active": true,
-   "posted": null,
-   "season": "",
-   "source": "speedy",
-   "key": "fresenius medical care north america::software engineering coop",
+   "key": "plus3 it systems::cloud engineer",
    "sources": [
     "speedy"
    ],
@@ -92248,7 +92695,7 @@
   },
   {
    "company": "Nintendo",
-   "title": "Intern - Software Engineer - Connectivity - NTD",
+   "title": "Intern - Software Engineer - Audio - NTD",
    "locations": [
     "Redmond, WA"
    ],
@@ -92257,7 +92704,7 @@
    "posted": null,
    "season": "",
    "source": "speedy",
-   "key": "nintendo::software engineer connectivity ntd",
+   "key": "nintendo::software engineer audio ntd",
    "sources": [
     "speedy"
    ],
@@ -92269,7 +92716,7 @@
   },
   {
    "company": "Nintendo",
-   "title": "Intern - Software Engineer - Audio - NTD",
+   "title": "Intern - Software Engineer - Connectivity - NTD",
    "locations": [
     "Redmond, WA"
    ],
@@ -92278,7 +92725,7 @@
    "posted": null,
    "season": "",
    "source": "speedy",
-   "key": "nintendo::software engineer audio ntd",
+   "key": "nintendo::software engineer connectivity ntd",
    "sources": [
     "speedy"
    ],
@@ -92311,7 +92758,7 @@
   },
   {
    "company": "HP",
-   "title": "Software Product Security Intern - HP IQ",
+   "title": "Software Engineering Intern - Connectivity - HP IQ",
    "locations": [
     "San Francisco, CA"
    ],
@@ -92320,7 +92767,7 @@
    "posted": null,
    "season": "",
    "source": "speedy",
-   "key": "hp::software product security  hp iq",
+   "key": "hp::software engineering  connectivity hp iq",
    "sources": [
     "speedy"
    ],
@@ -92583,6 +93030,48 @@
    "sourceCount": 1
   },
   {
+   "company": "Engramme",
+   "title": "Full-Stack Software Engineer - Co-op / extended internship",
+   "locations": [
+    "San Francisco, CA"
+   ],
+   "url": "",
+   "active": true,
+   "posted": null,
+   "season": "",
+   "source": "speedy",
+   "key": "engramme::fullstack software engineer coop extended",
+   "sources": [
+    "speedy"
+   ],
+   "watched": false,
+   "firmId": null,
+   "firmName": null,
+   "hot": null,
+   "sourceCount": 1
+  },
+  {
+   "company": "Engramme",
+   "title": "Back-End Software Engineer - Co-op / extended internship",
+   "locations": [
+    "San Francisco, CA"
+   ],
+   "url": "",
+   "active": true,
+   "posted": null,
+   "season": "",
+   "source": "speedy",
+   "key": "engramme::backend software engineer coop extended",
+   "sources": [
+    "speedy"
+   ],
+   "watched": false,
+   "firmId": null,
+   "firmName": null,
+   "hot": null,
+   "sourceCount": 1
+  },
+  {
    "company": "Peraton",
    "title": "Mission Systems Software & Edge Computing Intern - Norman - OK",
    "locations": [
@@ -92783,6 +93272,27 @@
    "season": "",
    "source": "speedy",
    "key": "peraton::software development  topeka ks",
+   "sources": [
+    "speedy"
+   ],
+   "watched": false,
+   "firmId": null,
+   "firmName": null,
+   "hot": null,
+   "sourceCount": 1
+  },
+  {
+   "company": "Skyband Systems",
+   "title": "Summer 2027 Internship: Software Engineering",
+   "locations": [
+    "Kirkland, WA"
+   ],
+   "url": "",
+   "active": true,
+   "posted": null,
+   "season": "",
+   "source": "speedy",
+   "key": "skyband systems::software engineering",
    "sources": [
     "speedy"
    ],
@@ -93088,7 +93598,7 @@
   },
   {
    "company": "Franklin Electric",
-   "title": "Fall 2027 Electrical/Software Engineering Co-op",
+   "title": "Summer 2027 Electrical/Software Engineering Co-op",
    "locations": [
     "Fort Wayne, IN"
    ],
@@ -93098,6 +93608,27 @@
    "season": "",
    "source": "speedy",
    "key": "franklin electric::electricalsoftware engineering coop",
+   "sources": [
+    "speedy"
+   ],
+   "watched": false,
+   "firmId": null,
+   "firmName": null,
+   "hot": null,
+   "sourceCount": 1
+  },
+  {
+   "company": "Astranis Space Technologies",
+   "title": "Flight Software Intern - Summer 2027",
+   "locations": [
+    "San Francisco, CA"
+   ],
+   "url": "",
+   "active": true,
+   "posted": null,
+   "season": "",
+   "source": "speedy",
+   "key": "astranis space technologies::flight software",
    "sources": [
     "speedy"
    ],
@@ -93119,27 +93650,6 @@
    "season": "",
    "source": "speedy",
    "key": "astranis space technologies::software engineer backend",
-   "sources": [
-    "speedy"
-   ],
-   "watched": false,
-   "firmId": null,
-   "firmName": null,
-   "hot": null,
-   "sourceCount": 1
-  },
-  {
-   "company": "Astranis Space Technologies",
-   "title": "Flight Software Intern - Winter 2027",
-   "locations": [
-    "San Francisco, CA"
-   ],
-   "url": "",
-   "active": true,
-   "posted": null,
-   "season": "",
-   "source": "speedy",
-   "key": "astranis space technologies::flight software",
    "sources": [
     "speedy"
    ],
@@ -93423,6 +93933,48 @@
    "sourceCount": 1
   },
   {
+   "company": "apexanalytix",
+   "title": "IT & Cloud Intern - Summer 2027",
+   "locations": [
+    "Greensboro, NC"
+   ],
+   "url": "",
+   "active": true,
+   "posted": null,
+   "season": "",
+   "source": "speedy",
+   "key": "apexanalytix::it cloud",
+   "sources": [
+    "speedy"
+   ],
+   "watched": false,
+   "firmId": null,
+   "firmName": null,
+   "hot": null,
+   "sourceCount": 1
+  },
+  {
+   "company": "apexanalytix",
+   "title": "Robotic Process Automation Developer Intern - Summer 2027",
+   "locations": [
+    "Greensboro, NC"
+   ],
+   "url": "",
+   "active": true,
+   "posted": null,
+   "season": "",
+   "source": "speedy",
+   "key": "apexanalytix::robotic process automation developer",
+   "sources": [
+    "speedy"
+   ],
+   "watched": false,
+   "firmId": null,
+   "firmName": null,
+   "hot": null,
+   "sourceCount": 1
+  },
+  {
    "company": "Gecko Robotics",
    "title": "Software Engineering Intern",
    "locations": [
@@ -93476,6 +94028,27 @@
    "season": "",
    "source": "speedy",
    "key": "rilla::software engineering   grads",
+   "sources": [
+    "speedy"
+   ],
+   "watched": false,
+   "firmId": null,
+   "firmName": null,
+   "hot": null,
+   "sourceCount": 1
+  },
+  {
+   "company": "CymSTAR",
+   "title": "Software Engineer Intern - Tulsa",
+   "locations": [
+    "Cayman Islands"
+   ],
+   "url": "",
+   "active": true,
+   "posted": null,
+   "season": "",
+   "source": "speedy",
+   "key": "cymstar::software engineer  tulsa",
    "sources": [
     "speedy"
    ],
@@ -93612,6 +94185,48 @@
    "sourceCount": 1
   },
   {
+   "company": "Solidigm",
+   "title": "2027 Graduate Software - Firmware & AI Engineering Internships - US",
+   "locations": [
+    "Rancho Cordova, CA"
+   ],
+   "url": "",
+   "active": true,
+   "posted": null,
+   "season": "",
+   "source": "speedy",
+   "key": "solidigm::graduate software firmware ai engineering s us",
+   "sources": [
+    "speedy"
+   ],
+   "watched": false,
+   "firmId": null,
+   "firmName": null,
+   "hot": null,
+   "sourceCount": 1
+  },
+  {
+   "company": "Solidigm",
+   "title": "2027 Undergraduate Software Development & Firmware Engineering Internships - US",
+   "locations": [
+    "Rancho Cordova, CA"
+   ],
+   "url": "",
+   "active": true,
+   "posted": null,
+   "season": "",
+   "source": "speedy",
+   "key": "solidigm::undergraduate software development firmware engineering s us",
+   "sources": [
+    "speedy"
+   ],
+   "watched": false,
+   "firmId": null,
+   "firmName": null,
+   "hot": null,
+   "sourceCount": 1
+  },
+  {
    "company": "Impact Advisors",
    "title": "Cloud ERP Implementation Intern",
    "locations": [
@@ -93697,27 +94312,6 @@
   },
   {
    "company": "Blue Origin",
-   "title": "Summer 2027 Software Developer Internship - Graduate",
-   "locations": [
-    "Seattle, WA"
-   ],
-   "url": "",
-   "active": true,
-   "posted": null,
-   "season": "",
-   "source": "speedy",
-   "key": "blue origin::software developer  graduate",
-   "sources": [
-    "speedy"
-   ],
-   "watched": false,
-   "firmId": null,
-   "firmName": null,
-   "hot": null,
-   "sourceCount": 1
-  },
-  {
-   "company": "Blue Origin",
    "title": "Summer 2027 Avionics Software Internship - Graduate",
    "locations": [
     "Seattle, WA"
@@ -93738,17 +94332,17 @@
    "sourceCount": 1
   },
   {
-   "company": "GPC",
-   "title": "Cloud SRE Intern",
+   "company": "Blue Origin",
+   "title": "Summer 2027 Software Developer Internship - Graduate",
    "locations": [
-    "Birmingham, AL"
+    "Seattle, WA"
    ],
    "url": "",
    "active": true,
    "posted": null,
    "season": "",
    "source": "speedy",
-   "key": "gpc::cloud sre",
+   "key": "blue origin::software developer  graduate",
    "sources": [
     "speedy"
    ],
@@ -93770,6 +94364,27 @@
    "season": "",
    "source": "speedy",
    "key": "gpc::cloud developer",
+   "sources": [
+    "speedy"
+   ],
+   "watched": false,
+   "firmId": null,
+   "firmName": null,
+   "hot": null,
+   "sourceCount": 1
+  },
+  {
+   "company": "GPC",
+   "title": "Cloud SRE Intern",
+   "locations": [
+    "Birmingham, AL"
+   ],
+   "url": "",
+   "active": true,
+   "posted": null,
+   "season": "",
+   "source": "speedy",
+   "key": "gpc::cloud sre",
    "sources": [
     "speedy"
    ],
